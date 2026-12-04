@@ -63,16 +63,53 @@
 ## Instalación rápida
 
 ### Requisitos
-- **Node.js 20+** instalado.
+- **Node.js 20+** instalado ([descargar LTS gratis](https://nodejs.org)).
 
-### Pasos
+### Opción 1: Inicio automático en Windows (Recomendado)
+Si descargaste el proyecto o el archivo `SongStage-clean.zip` desde **Releases**, no necesitas usar la consola:
+
+1. Descomprime la carpeta de **SongStage**.
+2. Haz doble clic en **`Iniciar-SongStage.bat`**.
+
+El lanzador se encarga de todo automáticamente:
+- Comprueba que **Node.js** esté instalado.
+- Crea el archivo `.env` desde `.env.example` si no existe.
+- Instala las dependencias (`npm install`) automáticamente **solo la primera vez**.
+- Prepara y migra la base de datos local **SQLite** (al ser una instalación nueva, abrirá el asistente de **Onboarding**).
+- Abre `http://localhost:3000` en tu navegador y deja el servidor activo en tu red Wi-Fi local.
+
+> **Importante:** Mantén abierta la ventana negra mientras uses SongStage. Para cerrar la app, simplemente cierra esa ventana.
+
+---
+
+### Opción 2: Instalación manual (Windows / macOS / Linux)
 ```bash
 # 1. Clonar el repositorio
-git clone [https://github.com/Pedrolonpy/SongStage.git](https://github.com/Pedrolonpy/SongStage.git)
+git clone https://github.com/Pedrolonpy/SongStage.git
 cd SongStage
 
 # 2. Instalar dependencias
 npm install
 
-# 3. Iniciar el sistema (PC y red Wi-Fi local)
+# 3. (Opcional) Cargar 2 canciones de ejemplo de dominio público
+npm run seed:demo
+
+# 4. Iniciar el sistema (PC y red Wi-Fi local)
 npm run dev
+```
+
+Abre `http://localhost:3000` en tu navegador. Si es tu primera vez, se abrirá el asistente inicial para configurar tu idioma y el nombre de tu equipo o iglesia.
+
+---
+
+## Abrir en el teléfono (Wi-Fi + QR)
+
+1. Conecta tu teléfono al **mismo Wi-Fi** que la PC donde corre SongStage.
+2. En la PC, haz clic en el ícono de **QR** en la parte inferior de la barra lateral izquierda.
+3. Escanea el código con la cámara de tu celular: SongStage se abrirá al instante en el menú de **Inicio** con diseño móvil nativo (y puedes agregarlo a tu pantalla de inicio como PWA).
+
+---
+
+## Licencia
+
+Distribuido bajo licencia **MIT**. Consulta el archivo `LICENSE` para más detalles.
