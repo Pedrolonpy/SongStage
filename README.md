@@ -1,51 +1,78 @@
-# SongStage
+<div align="center">
+  <img src="public/logo.png" alt="SongStage Logo" width="84" />
+  <h1>SongStage</h1>
+  <p><strong>Sistema integral de gestión de alabanza, cancionero con acordes, guías de culto en PDF y planificación de eventos para iglesias.</strong></p>
 
-**SongStage** es una aplicación web de código abierto (open source) y gratuita diseñada para iglesias y equipos de alabanza. Permite organizar tu cancionero, editar letras y acordes por bloques, transponer en tiempo real, exportar hojas listas para imprimir en PDF y planificar tus reuniones — todo respaldado localmente en **SQLite**.
+  <p>
+    <a href="https://github.com/Pedrolonpy/SongStage/stargazers">
+      <img src="https://img.shields.io/github/stars/Pedrolonpy/SongStage?style=flat-square&color=0066FF" alt="Stars" />
+    </a>
+    <img src="https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=next.js" alt="Next.js 16" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+    <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+    <img src="https://img.shields.io/badge/PDF-jsPDF-red?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="jsPDF" />
+    <img src="https://img.shields.io/badge/i18n-ES%20%7C%20EN%20%7C%20PT-0066FF?style=flat-square" alt="Idiomas" />
+  </p>
 
-> **Nota:** SongStage se encuentra en desarrollo activo. Puedes reportar errores, proponer mejoras o colaborar directamente en el repositorio.
+  <p>
+    <a href="#características-principales">Características</a> ·
+    <a href="#vistas-del-sistema">Capturas</a> ·
+    <a href="#instalación-rápida">Instalación</a> ·
+    <a href="#abrir-en-el-teléfono-wi-fi--qr">Modo Móvil</a>
+  </p>
+</div>
 
-## Funciones principales
+---
 
-- **Cancionero organizado:** Búsqueda rápida por título o letra, carpetas personalizadas, favoritos, temas/etiquetas y filtros avanzados.
-- **Editor por bloques en pantalla dividida:** Escritura inline estilo ChordPro (`[G]Sublime gracia`) con vista previa en vivo, arrastrar y soltar, renumeración automática de secciones, barra de acordes diatónicos (`Alt+1..6`) y avisos compactos de repetición (`Repite Intro`, `Repite Coro`).
-- **Transposición y notación en vivo:** Cambia de tonalidad al instante y alterna entre notación **Americana** (`G`, `Em`), **Números / Nashville** (`1`, `6m`) y **Numerales Romanos** (`I`, `vi`).
-- **Exportación a PDF, ChordPro y Texto:** Genera hojas limpias en 1 o 2 columnas con tamaños de acordes/letras configurables en `pt`, insignias por sección, notas del director musical (MD) y marca de agua.
-- **Personalización de tipografía y colores:** Configura fuentes (`Inter`, `Roboto`, `Arial`, `Georgia`, `JetBrains Mono`) y colores a nivel global (separando modo oscuro y modo claro/PDF) o de forma individual por canción.
-- **Herramientas para ensayo:** Metrónomo integrado, desplazamiento automático (auto-scroll), modo escenario a pantalla completa y diagramas de acordes de guitarra.
-- **Modo claro y modo oscuro:** Interfaz adaptable con soporte PWA para usar desde computadora, tablet o teléfono.
+<!-- DEMO PRINCIPAL: Borra esta línea y arrastra tu video .mp4 o GIF aquí en el editor web de GitHub -->
+<div align="center">
+  <img src="docs/media/demo.gif" alt="Demo de SongStage" width="100%" />
+</div>
 
-## Requisitos
+---
 
-- **Node.js** 20 o superior (recomendado Node.js 22/24 LTS).
-- **npm** (incluido con Node.js).
+## Características principales
+
+- **Cancionero y Acordes:** Biblioteca organizada por carpetas, transposición instantánea de tonalidad, metrónomo integrado, auto-scroll y visor limpio para escenario.
+- **Guía de Dirección de Culto (PDF A4):** Constructor en pantalla dividida con vista previa A4 en vivo, editor enriquecido para la reflexión (negrita, viñetas, colores y resaltados), modo *Solo letra* o *Con acordes* y exportación nativa a PDF.
+- **Eventos y Setlists:** Planificación de cultos con portadas personalizadas, asignación de roles por ministerio (Dirección, Banda, Voces, Multimedia), ensayos, recordatorios y setlist sincronizado.
+- **Estadísticas de Repertorio:** Panel con métricas mensuales de canciones cantadas para evitar repeticiones, actividad de miembros, historial de eventos y exportación a CSV.
+- **Experiencia Móvil + QR Instantáneo:** Escanea el código QR desde el mismo Wi-Fi para abrir SongStage en el teléfono con interfaz tipo app nativa, pantalla de carga, barra flotante *Liquid Glass* y soporte PWA.
+- **Multi-idioma y Onboarding:** Disponible en Español, Inglés y Portugués, con asistente inicial para crear tu equipo e invitar integrantes por enlace.
+
+---
+
+## Vistas del sistema
+
+### Escritorio
+| Inicio y Próximo Evento | Cancionero y Acordes |
+| :---: | :---: |
+| <img src="docs/media/desktop-home.png" alt="Dashboard de Inicio" width="430" /> | <img src="docs/media/desktop-songs.png" alt="Cancionero" width="430" /> |
+
+| Constructor de Guía de Culto (PDF) | Eventos y Estadísticas |
+| :---: | :---: |
+| <img src="docs/media/desktop-guide.png" alt="Guía de Culto PDF" width="430" /> | <img src="docs/media/desktop-events.png" alt="Eventos y Estadísticas" width="430" /> |
+
+### Versión Móvil (Wi-Fi / PWA)
+| Inicio Móvil | Visor de Canciones | Ajustes y Tema |
+| :---: | :---: | :---: |
+| <img src="docs/media/mobile-home.png" alt="Inicio Móvil" width="240" /> | <img src="docs/media/mobile-song.png" alt="Visor de Canciones Móvil" width="240" /> | <img src="docs/media/mobile-settings.png" alt="Ajustes Móvil" width="240" /> |
+
+---
 
 ## Instalación rápida
 
-1. Clona el repositorio e instala las dependencias:
+### Requisitos
+- **Node.js 20+** instalado.
 
+### Pasos
 ```bash
-git clone https://github.com/tu-usuario/songstage.git
-cd songstage
+# 1. Clonar el repositorio
+git clone [https://github.com/Pedrolonpy/SongStage.git](https://github.com/Pedrolonpy/SongStage.git)
+cd SongStage
+
+# 2. Instalar dependencias
 npm install
-```
 
-2. Inicia el servidor de desarrollo:
-
-```bash
+# 3. Iniciar el sistema (PC y red Wi-Fi local)
 npm run dev
-```
-
-3. Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
-
-Al iniciar por primera vez, SongStage crea automáticamente la base de datos SQLite en `data/songstage.db`, aplica todas las migraciones y carga 2 canciones de ejemplo para que puedas probarlo al instante sin configuración adicional.
-
-## Scripts útiles
-
-- `npm run dev` — Inicia el servidor local de desarrollo.
-- `npm run build` — Compila la aplicación para producción.
-- `npm test` — Ejecuta la suite de pruebas unitarias.
-- `npm run migrate` — Aplica manualmente las migraciones SQLite pendientes.
-
-## Licencia
-
-Este proyecto se distribuye bajo la licencia **MIT**. Consulta el archivo [LICENSE](LICENSE) para más detalles.
