@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="public/Banner_SONGSTAGE.png" alt="SongStage Banner" width="84" />
+  <img src="public/Banner_SONGSTAGE.png" alt="SongStage Banner" width="2000" />
   <h1>SongStage</h1>
   <p><strong>Sistema integral de gestión de alabanza, cancionero con acordes, guías de culto en PDF y planificación de eventos para iglesias.</strong></p>
 
@@ -47,16 +47,16 @@
 ### Escritorio
 | Inicio y Próximo Evento | Cancionero y Acordes |
 | :---: | :---: |
-| <img src="docs/media/desktop-home.png" alt="Dashboard de Inicio" width="430" /> | <img src="docs/media/desktop-songs.png" alt="Cancionero" width="430" /> |
+| <img src="public/Capturas/captura2.png" alt="Dashboard de Inicio" width="430" /> | <img src="public/Capturas/captura3.png" alt="Cancionero" width="430" /> |
 
 | Constructor de Guía de Culto (PDF) | Eventos y Estadísticas |
 | :---: | :---: |
-| <img src="docs/media/desktop-guide.png" alt="Guía de Culto PDF" width="430" /> | <img src="docs/media/desktop-events.png" alt="Eventos y Estadísticas" width="430" /> |
+| <img src="public/Capturas/captura2.png" alt="Guía de Culto PDF" width="430" /> | <img src="public/Capturas/captura5.png" alt="Eventos y Estadísticas" width="430" /> |
 
 ### Versión Móvil (Wi-Fi / PWA)
 | Inicio Móvil | Visor de Canciones | Ajustes y Tema |
 | :---: | :---: | :---: |
-| <img src="docs/media/mobile-home.png" alt="Inicio Móvil" width="240" /> | <img src="docs/media/mobile-song.png" alt="Visor de Canciones Móvil" width="240" /> | <img src="docs/media/mobile-settings.png" alt="Ajustes Móvil" width="240" /> |
+| <img src="public/Capturas/captura7.jpeg" alt="Inicio Móvil" width="240" /> | <img src="public/Capturas/captura6.jpeg" alt="Visor de Canciones Móvil" width="240" /> | <img src="public/Capturas/captura1.png" alt="Acerca De" width="240" /> |
 
 ---
 
