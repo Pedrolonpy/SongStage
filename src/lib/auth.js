@@ -1,0 +1,122 @@
+import { betterAuth } from 'better-auth';
+import { nextCookies } from 'better-auth/next-js';
+import { magicLink, emailOTP } from 'better-auth/plugins';
+import { getDb } from './db.js';
+import { mailFrom, mailSend } from './mail.js';
+import { signUpDisabled } from './signup.js';
+import { siteConfig } from '../components/config.js';
+
+const html = ({ url, token }) => `
+  <body style="margin: 0; padding: 0; background-color: #efefef;">
+    <table role="presentation" style="width: 100%; border-collapse: collapse; border: 0;">
+      <tr>
+        <td align="center" style="padding: 1rem 2rem;">
+          <div style="padding: 1rem; background-color: #ffffff; text-align: center;">
+            <h1 style="margin: 1rem 0 0 0; color: #000000;">Inicia sesión en</h1>
+            <h2 style="margin: 0 0 1rem 0; color: #000000;">${siteConfig.name}</h2>
+            <div style="margin: 1rem 0;">
+              <p>Haz clic en el siguiente enlace para ingresar.</p>
+              <p>
+                <a href="${url}" target="_blank" style="padding: 0.75rem 1.25rem; border-radius: 0.75rem; color: #ffffff; background: #2563EB; font-weight: 600; display: inline-block; margin: 0.5rem 0; text-decoration: none;">
+                  Ingresar a tu cuenta
+                </a>
+              </p>
+            </div>
+            <p>- O -</p>
+            <div style="margin: 1rem 0;">
+              <p>Usa este código para iniciar sesión:</p>
+              <div style="font-size: 1.5rem; font-weight: bold; letter-spacing: 0.5rem; padding: 1rem; background: #f3f4f6; border-radius: 0.5rem;">
+                ${token}
+              </div>
+            </div>
+            <p>Si no solicitaste este acceso, puedes ignorar este correo.</p>
+            <p>Saludos,<br>${siteConfig.from}</p>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </body>
+`;
+
+const text = ({ url, token }) =>
+  `Inicia sesión en ${siteConfig.name}\n\nCopia y pega este enlace en tu navegador:\n${url}\n\nO usa este código para ingresar: ${token}\n\nSi no solicitaste este acceso, puedes ignorar este correo.\n\nSaludos,\n${siteConfig.from}`;
+
+export const ipResolution = {
+  ipAddressHeaders: ['x-forwarded-for', 'cf-connecting-ip'],
+  // Loopback and the private ranges: every hop between the tunnel and the container is our own.
+  trustedProxies: ['127.0.0.1/32', '::1/128', '10.0.0.0/8', '172.16.0.0/12', '192.168.0.0/16', 'fc00::/7'],
+};
+
+let instance = null;
+
+export function getAuth() {
+  instance ??= betterAuth({
+    appName: siteConfig.name,
+    baseURL: siteConfig.url,
+    secret: process.env.AUTH_SECRET,
+    database: getDb(),
+    emailAndPassword: {
+      enabled: false,
+    },
+    // The last lock, behind both plugins' disableSignUp: whatever path tries to make an account,
+    // the database refuses it while sign-up is closed.
+    databaseHooks: {
+      user: {
+        create: {
+          before: async () => (signUpDisabled ? false : undefined),
+        },
+      },
+    },
+    session: {
+      expiresIn: 60 * 60 * 24 * 14,
+      updateAge: 60 * 60 * 24,
+    },
+    plugins: [
+      magicLink({
+        expiresIn: 2 * 60 * 60,
+        // A link for an address with no account signs nobody in while sign-up is closed.
+        disableSignUp: signUpDisabled,
+        sendMagicLink: async ({ email, url }, ctx) => {
+          // While sign-up is closed, an address with no account gets exactly the response an
+          // existing one does, so the form cannot be used to find out who has an account, and
+          // no mail goes out: the server cannot be made to email strangers.
+          if (signUpDisabled && !(await ctx.context.internalAdapter.findUserByEmail(email))) return;
+
+          // The one-time code is minted here so a single email carries both ways in, which is
+          // why emailOTP's own sender below is intentionally silent.
+          const otp = await getAuth().api.createVerificationOTP({
+            body: { email, type: 'sign-in' },
+          });
+
+          await mailSend({
+            from: `${siteConfig.from} <${mailFrom}>`,
+            to: email,
+            subject: `Inicia sesión en ${siteConfig.name}`,
+            html: html({ url, token: otp }),
+            text: text({ url, token: otp }),
+          });
+        },
+      }),
+      emailOTP({
+        expiresIn: siteConfig.signIn.codeSeconds,
+        // The same rule for the code: it never makes an account while sign-up is closed.
+        disableSignUp: signUpDisabled,
+        // Deliberately sends nothing: the code travels inside the magic-link email above.
+        // Anything that requests a code without going through sendMagicLink gets silence.
+        async sendVerificationOTP() {},
+      }),
+      // Must stay last: plugins with `after` hooks that run past it can set cookies which
+      // never reach Next's cookie store, which would silently break sign-in.
+      nextCookies(),
+    ],
+    advanced: {
+      cookiePrefix: siteConfig.cookiePrefix,
+      ipAddress: ipResolution,
+    },
+    logger: {
+      level: 'warn',
+    },
+  });
+
+  return instance;
+}

@@ -1,0 +1,49 @@
+{
+  "name": "songstage",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0 -p 3000",
+    "start": "next start -H 0.0.0.0 -p 3000",
+    "build": "next build",
+    "lint": "eslint",
+    "test": "node --test \"src/**/*.test.js\"",
+    "migrate": "node scripts/migrate.js",
+    "seed": "node scripts/seed.js",
+    "seed:demo": "node scripts/seed-demo.js",
+    "pack:clean": "node scripts/pack-clean.js",
+    "claim": "node scripts/claim.js",
+    "icons": "node scripts/make-icons.js",
+    "backup": "node scripts/backup.js"
+  },
+  "dependencies": {
+    "@tombatossals/chords-db": "^0.5.1",
+    "@tombatossals/react-chords": "github:tombatossals/react-chords#3788063",
+    "better-auth": "^1.7.27",
+    "better-sqlite3": "^13.2.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "fuse.js": "^7.5.0",
+    "input-otp": "^1.5.0",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^1.77.0",
+    "next": "16.4.6",
+    "next-themes": "^0.4.6",
+    "nodemailer": "^10.6.1",
+    "qrcode": "^1.5.4",
+    "radix-ui": "^1.8.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwind-merge": "^3.7.1",
+    "vaul": "^1.1.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "eslint": "^10.15.0",
+    "eslint-config-next": "16.4.6",
+    "sharp": "^0.35.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "type": "module"
+}

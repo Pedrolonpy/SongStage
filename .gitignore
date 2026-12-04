@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Testing
+/coverage
+
+# Next.js
+.next/
+out/
+/build
+
+# Environment files
+.env
+.env*
+!.env.example
+
+# Local SQLite databases & private data
+data/*.db
+/data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+
+# User uploaded assets (keep directory tracked)
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Temporary / reference / logs / release zips
+/_ref/
+*.har
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.DS_Store
+*.pem
+*.tsbuildinfo
+next-env.d.ts
+/.playwright-mcp/
+/.vercel
+SongStage-github.zip
+SongStage-clean.zip
