@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="public/logo.png" alt="SongStage Logo" width="84" />
+  <img src="public/Banner_SONGSTAGE.png" alt="SongStage Banner" width="84" />
   <h1>SongStage</h1>
   <p><strong>Sistema integral de gestión de alabanza, cancionero con acordes, guías de culto en PDF y planificación de eventos para iglesias.</strong></p>
 
