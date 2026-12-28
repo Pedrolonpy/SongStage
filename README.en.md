@@ -2,7 +2,7 @@
   <a href="README.md">Español</a> · <strong>English</strong>
 </p>
 
-<a href="https://pedrolonpy.github.io/SongStage/"><img src=".github/songstage-banner.png" width="100%" alt="SongStage — Your songs, ready for Sunday. Free for Windows."></a>
+<a href="https://pedrolonpy.github.io/SongStage/en/"><img src="docs/assets/songstage-social-preview-en.png" width="100%" alt="SongStage — Your songs, ready for Sunday. Free for Windows."></a>
 
 <p align="center">
   <a href="https://github.com/Pedrolonpy/SongStage/releases"><img src="https://img.shields.io/github/downloads/Pedrolonpy/SongStage/total?label=Downloads&amp;color=0969da&amp;style=flat" alt="Total downloads across all releases"></a>
@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Pedrolonpy/SongStage/releases/latest"><strong>Download for Windows</strong></a> ·
-  <a href="https://pedrolonpy.github.io/SongStage/">Website</a> ·
+  <a href="https://pedrolonpy.github.io/SongStage/en/">Website</a> ·
   <a href="https://github.com/Pedrolonpy/SongStage/issues">Report an issue</a>
 </p>
 
