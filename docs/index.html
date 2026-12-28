@@ -100,8 +100,8 @@
   }
   </script>
   <link rel="preload" href="assets/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="landing.css">
-  <script defer src="landing.js"></script>
+  <link rel="stylesheet" href="landing.css?v=capturas1">
+  <script defer src="landing.js?v=capturas1"></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -207,7 +207,16 @@
       </div>
     </section>
 
-    <div class="ticker" aria-hidden="true"><div class="track"></div></div>
+    <div class="ticker" role="region" aria-label="Explorar capturas de SongStage"><div class="track"></div></div>
+    <dialog class="shots" aria-labelledby="shot-title">
+      <div class="shot-bar">
+        <strong id="shot-title" aria-live="polite"></strong>
+        <button type="button" aria-label="Captura anterior" data-step="-1">←</button>
+        <button type="button" aria-label="Captura siguiente" data-step="1">→</button>
+        <button type="button" aria-label="Cerrar captura" autofocus>×</button>
+      </div>
+      <a target="_blank" rel="noopener" aria-label="Ver captura en tamaño original"><img alt=""></a>
+    </dialog>
     <section class="section" id="funciones" aria-labelledby="titulo-funciones">
       <div class="wrap">
         <div class="section-head">

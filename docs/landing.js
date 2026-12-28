@@ -67,31 +67,66 @@ show(0)
 const track = document.querySelector('.track')
 const featureIcons = document.querySelectorAll('.feature-icon svg')
 const tickerItems = [
-  ['Biblioteca', featureIcons[0]],
-  ['Guía de cultos', 'M5 3h14v18H5z M8 8l1 1 2-2 M14 8h2 M8 13h8 M8 17h5'],
-  ['Crea tu himnario', 'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15 M16 14V9l3-1 M16 14a1.5 1.5 0 1 1-3 0 1.5 1.5 0 1 1 3 0'],
-  ['Acordes', featureIcons[1]],
-  ['Transposición', 'M6 20V4m-4 4 4-4 4 4 M18 4v16m-4-4 4 4 4-4'],
-  ['Metrónomo', 'M3 21 9 3h5l2 6m2 6 2 6H3 M10 17 21 5 M6 17h11'],
-  ['Presentación', featureIcons[2]],
-  ['Recursos', featureIcons[3]],
-  ['Eventos', featureIcons[4]],
-  ['Exportar a PDF', 'M14 2H5v20h14V7z M14 2v5h5 M12 10v8m-3-3 3 3 3-3'],
-  ['Estadísticas', 'M3 3v18h18 M8 16v-5 M13 16V5 M18 16V8'],
-  ['Copias locales', featureIcons[5]],
+  ['Biblioteca', featureIcons[0], 'biblioteca'],
+  ['Guía de cultos', 'M5 3h14v18H5z M8 8l1 1 2-2 M14 8h2 M8 13h8 M8 17h5', 'guia'],
+  ['Crea tu himnario', 'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15 M16 14V9l3-1 M16 14a1.5 1.5 0 1 1-3 0 1.5 1.5 0 1 1 3 0', 'himnario'],
+  ['Acordes', featureIcons[1], 'acordes'],
+  ['Transposición', 'M6 20V4m-4 4 4-4 4 4 M18 4v16m-4-4 4 4 4-4', 'transposicion'],
+  ['Metrónomo', 'M3 21 9 3h5l2 6m2 6 2 6H3 M10 17 21 5 M6 17h11', 'metronomo'],
+  ['Presentación', featureIcons[2], 'presentacion'],
+  ['Recursos', featureIcons[3], 'recursos'],
+  ['Eventos', featureIcons[4], 'eventos'],
+  ['Exportar a PDF', 'M14 2H5v20h14V7z M14 2v5h5 M12 10v8m-3-3 3 3 3-3', 'pdf'],
+  ['Estadísticas', 'M3 3v18h18 M8 16v-5 M13 16V5 M18 16V8', 'estadisticas'],
+  ['Copias locales', featureIcons[5], 'copias'],
 ]
-for (const [label, source] of tickerItems) {
+for (const [index, [label, source]] of tickerItems.entries()) {
   const icon = typeof source === 'string' ? featureIcons[0].cloneNode(false) : source.cloneNode(true)
   if (typeof source === 'string') {
     const path = document.createElementNS(icon.namespaceURI, 'path')
     path.setAttribute('d', source)
     icon.append(path)
   }
-  const item = document.createElement('span')
+  const item = document.createElement('button')
+  item.type = 'button'
+  item.dataset.index = index
+  item.setAttribute('aria-haspopup','dialog')
+  icon.setAttribute('aria-hidden','true')
   item.append(icon,label)
   track.append(item)
 }
-for (const item of [...track.children]) track.append(item.cloneNode(true))
+for (const item of [...track.children]) {
+  const copy = item.cloneNode(true)
+  copy.tabIndex = -1
+  copy.setAttribute('aria-hidden','true')
+  track.append(copy)
+}
+
+const shotDialog = document.querySelector('.shots')
+let shotIndex = 0
+function showShot(index) {
+  shotIndex = (index + tickerItems.length) % tickerItems.length
+  const [label, , file] = tickerItems[shotIndex]
+  const img = shotDialog.querySelector('img')
+  shotDialog.querySelector('strong').textContent = label
+  img.alt = label + ' en SongStage para Windows'
+  img.src = 'assets/funcion-' + file + '.jpg'
+  img.parentElement.href = img.src
+  if (!shotDialog.open) shotDialog.showModal()
+}
+track.addEventListener('click', event => {
+  const item = event.target.closest('button')
+  if (item) showShot(Number(item.dataset.index))
+})
+shotDialog.addEventListener('click', event => {
+  const button = event.target.closest('button')
+  if (button?.dataset.step) showShot(shotIndex + Number(button.dataset.step))
+  else if (button || event.target === shotDialog) shotDialog.close()
+})
+shotDialog.addEventListener('keydown', event => {
+  if (event.key === 'ArrowLeft') showShot(shotIndex - 1)
+  if (event.key === 'ArrowRight') showShot(shotIndex + 1)
+})
 
 const motion = matchMedia('(prefers-reduced-motion: reduce)')
 const word = document.querySelector('#word')
