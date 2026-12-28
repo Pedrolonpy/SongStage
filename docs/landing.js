@@ -1,3 +1,28 @@
+const english = document.documentElement.lang === 'en'
+const localize = (es, en) => english ? en : es
+
+// Keep the section when switching between shareable language URLs.
+function syncLanguageLinks() {
+  document.querySelectorAll('.languages a').forEach(link => { link.hash = location.hash })
+}
+syncLanguageLinks()
+window.addEventListener('hashchange', syncLanguageLinks)
+
+async function showDownloads() {
+  try {
+    const response = await fetch('https://img.shields.io/github/downloads/Pedrolonpy/SongStage/total.json', {referrerPolicy: 'no-referrer'})
+    if (!response.ok) return
+    const { value } = await response.json()
+    if (!/^\d+(?:\.\d+)?[kMG]?$/.test(value)) return
+    const count = Number.isInteger(Number(value)) ? Number(value).toLocaleString(document.documentElement.lang) : value
+    const label = value === '1' ? localize('descarga', 'download') : localize('descargas', 'downloads')
+    document.querySelector('.downloads span').textContent = count + ' ' + label
+  } catch {
+    // Keep the GitHub Releases link if the counter is unavailable.
+  }
+}
+showDownloads()
+
 const themeButton = document.querySelector('.theme-toggle')
 const systemTheme = matchMedia('(prefers-color-scheme: dark)')
 const root = document.documentElement
@@ -7,7 +32,7 @@ try { manualTheme = ['dark','light'].includes(localStorage.getItem('songstage.th
 function applyTheme(dark) {
   root.dataset.theme = dark ? 'dark' : 'light'
   themeButton.setAttribute('aria-pressed', String(dark))
-  themeButton.title = dark ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'
+  themeButton.title = dark ? localize('Cambiar a modo claro','Switch to light mode') : localize('Cambiar a modo oscuro','Switch to dark mode')
   document.querySelector('meta[name="theme-color"]').content = getComputedStyle(root).getPropertyValue('--page').trim()
 }
 applyTheme(root.dataset.theme === 'dark')
@@ -24,7 +49,7 @@ systemTheme.addEventListener('change', event => {
 const menu = document.querySelector('.menu')
 function toggleMenu(open) {
   menu.setAttribute('aria-expanded', String(open))
-  menu.textContent = open ? 'Cerrar' : 'Menú'
+  menu.textContent = open ? localize('Cerrar','Close') : localize('Menú','Menu')
 }
 menu.onclick = () => toggleMenu(menu.getAttribute('aria-expanded') !== 'true')
 document.querySelector('.nav').onclick = () => toggleMenu(false)
@@ -40,7 +65,7 @@ const shots = Array.from(gallery.children)
 const tabs = document.createElement('div')
 tabs.className = 'tabs'
 tabs.setAttribute('role','group')
-tabs.setAttribute('aria-label','Elegir captura')
+tabs.setAttribute('aria-label',localize('Elegir captura','Choose screenshot'))
 function show(index) {
   shots.forEach((shot,i) => {
     shot.hidden = i !== index
@@ -67,18 +92,18 @@ show(0)
 const track = document.querySelector('.track')
 const featureIcons = document.querySelectorAll('.feature-icon svg')
 const tickerItems = [
-  ['Biblioteca', featureIcons[0], 'biblioteca'],
-  ['Guía de cultos', 'M5 3h14v18H5z M8 8l1 1 2-2 M14 8h2 M8 13h8 M8 17h5', 'guia'],
-  ['Crea tu himnario', 'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15 M16 14V9l3-1 M16 14a1.5 1.5 0 1 1-3 0 1.5 1.5 0 1 1 3 0', 'himnario'],
-  ['Acordes', featureIcons[1], 'acordes'],
-  ['Transposición', 'M6 20V4m-4 4 4-4 4 4 M18 4v16m-4-4 4 4 4-4', 'transposicion'],
-  ['Metrónomo', 'M3 21 9 3h5l2 6m2 6 2 6H3 M10 17 21 5 M6 17h11', 'metronomo'],
-  ['Presentación', featureIcons[2], 'presentacion'],
-  ['Recursos', featureIcons[3], 'recursos'],
-  ['Eventos', featureIcons[4], 'eventos'],
-  ['Exportar a PDF', 'M14 2H5v20h14V7z M14 2v5h5 M12 10v8m-3-3 3 3 3-3', 'pdf'],
-  ['Estadísticas', 'M3 3v18h18 M8 16v-5 M13 16V5 M18 16V8', 'estadisticas'],
-  ['Copias locales', featureIcons[5], 'copias'],
+  [localize('Biblioteca','Library'), featureIcons[0], 'biblioteca'],
+  [localize('Guía de cultos','Service guides'), 'M5 3h14v18H5z M8 8l1 1 2-2 M14 8h2 M8 13h8 M8 17h5', 'guia'],
+  [localize('Crea tu himnario','Build a hymnal'), 'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15 M16 14V9l3-1 M16 14a1.5 1.5 0 1 1-3 0 1.5 1.5 0 1 1 3 0', 'himnario'],
+  [localize('Acordes','Chords'), featureIcons[1], 'acordes'],
+  [localize('Transposición','Transposition'), 'M6 20V4m-4 4 4-4 4 4 M18 4v16m-4-4 4 4 4-4', 'transposicion'],
+  [localize('Metrónomo','Metronome'), 'M3 21 9 3h5l2 6m2 6 2 6H3 M10 17 21 5 M6 17h11', 'metronomo'],
+  [localize('Presentación','Presentation'), featureIcons[2], 'presentacion'],
+  [localize('Recursos','Resources'), featureIcons[3], 'recursos'],
+  [localize('Eventos','Events'), featureIcons[4], 'eventos'],
+  [localize('Exportar a PDF','Export to PDF'), 'M14 2H5v20h14V7z M14 2v5h5 M12 10v8m-3-3 3 3 3-3', 'pdf'],
+  [localize('Estadísticas','Statistics'), 'M3 3v18h18 M8 16v-5 M13 16V5 M18 16V8', 'estadisticas'],
+  [localize('Copias locales','Local backups'), featureIcons[5], 'copias'],
 ]
 for (const [index, [label, source]] of tickerItems.entries()) {
   const icon = typeof source === 'string' ? featureIcons[0].cloneNode(false) : source.cloneNode(true)
@@ -109,8 +134,8 @@ function showShot(index) {
   const [label, , file] = tickerItems[shotIndex]
   const img = shotDialog.querySelector('img')
   shotDialog.querySelector('strong').textContent = label
-  img.alt = label + ' en SongStage para Windows'
-  img.src = 'assets/funcion-' + file + '.jpg'
+  img.alt = label + localize(' en SongStage para Windows',' in SongStage for Windows')
+  img.src = (english ? '../' : '') + 'assets/funcion-' + file + '.jpg'
   img.parentElement.href = img.src
   if (!shotDialog.open) shotDialog.showModal()
 }
@@ -130,7 +155,7 @@ shotDialog.addEventListener('keydown', event => {
 
 const motion = matchMedia('(prefers-reduced-motion: reduce)')
 const word = document.querySelector('#word')
-const words = ['repertorio','ensayo','equipo','culto']
+const words = english ? ['songs','setlist','team','service'] : ['repertorio','ensayo','equipo','culto']
 let current = 0
 let timer
 function rotate() {

@@ -19,7 +19,7 @@ code{font-family:inherit}
 .theme-toggle svg{width:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .theme-toggle:hover{background:var(--soft);color:var(--blue)}
 .theme-toggle[aria-pressed=false] .sun,.theme-toggle[aria-pressed=true] .moon{display:none}
-@media(min-width:851px){
+@media(min-width:1001px){
   .header-inner .nav{order:1;margin-left:auto}
   .theme-toggle:not([hidden]){order:2;margin:0 0 0 14px}
 }
@@ -136,7 +136,7 @@ details p{padding:14px 32px 0 0}
 .download-card{text-align:center;border-radius:34px;padding:68px 20px;background:radial-gradient(ellipse at bottom left,#b8e8ff,transparent 66%),linear-gradient(125deg,#eff8ff,#e4e6ff)}
 .download-card p{margin:16px auto;max-width:600px}
 .footer-inner{gap:24px;padding:40px 0;flex-wrap:wrap}
-@media(max-width:850px){
+@media(max-width:1000px){
 .interactive .menu{display:block}
 .nav{flex-direction:column;align-items:stretch;gap:0;padding-bottom:16px;width:100%}
 .interactive .menu[aria-expanded=false]+.nav{display:none}
@@ -199,3 +199,14 @@ html:has(.shots[open]){overflow:hidden}
 .shot-bar button:hover{color:var(--page);background:var(--ink)}
 .shots a,.shots img{display:block;width:100%;cursor:zoom-in}
 .shots img{max-height:calc(90dvh - 76px);object-fit:contain}
+
+.languages{display:flex;align-items:center;gap:2px;padding:3px;background:var(--soft);border:1px solid var(--line);border-radius:24px;margin-left:auto}
+.languages a{display:grid;place-items:center;width:37px;height:34px;border-radius:18px;font-size:13px;font-weight:700;color:var(--muted)}
+.languages a:hover,.downloads:hover{color:var(--blue)}
+.languages [aria-current]{color:var(--blue);background:var(--page);box-shadow:0 1px 5px #0d11201a}
+.downloads{color:var(--blue);font-weight:700;font-variant-numeric:tabular-nums}
+@media(min-width:1001px){.languages{order:2;margin-left:20px}}
+@media(max-width:1000px){.theme-toggle:not([hidden]){margin-left:8px}}
+@media(max-width:480px){.header-inner .brand span{display:none}.header-inner .menu{padding:9px 12px}.meta li:has(.downloads){width:100%;text-align:center}.meta li:has(.downloads):before{display:none}}
+
+@media(max-width:385px){.meta li:nth-child(3){width:100%;text-align:center}.meta li:nth-child(3):before{display:none}}

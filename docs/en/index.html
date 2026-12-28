@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SongStage — Free OnStage alternative for churches</title>
+  <meta name="description" content="Free Windows app for worship teams. Organize songs and chords, create PDF hymnals, plan services and present lyrics offline.">
+  <meta name="keywords" content="SongStage, OnStage alternative, worship software, chords, Windows, worship planning, hymnals">
+  <meta name="application-name" content="SongStage">
+  <meta name="author" content="Pedro Rolón">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#ffffff">
+  <script>
+    (() => {
+      let theme
+      try { theme = localStorage.getItem('songstage.theme') } catch {}
+      if (theme !== 'dark' && theme !== 'light') {
+        theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+      }
+      document.documentElement.dataset.theme = theme
+    })()
+  </script>
+  <link rel="alternate" hreflang="es" href="https://pedrolonpy.github.io/SongStage/">
+  <link rel="alternate" hreflang="en" href="https://pedrolonpy.github.io/SongStage/en/">
+  <link rel="alternate" hreflang="x-default" href="https://pedrolonpy.github.io/SongStage/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_PY">
+  <link rel="canonical" href="https://pedrolonpy.github.io/SongStage/en/">
+  <link rel="icon" href="../assets/logo-navy.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SongStage">
+  <meta property="og:url" content="https://pedrolonpy.github.io/SongStage/en/">
+  <meta property="og:title" content="SongStage — Your songs ready for Sunday">
+  <meta property="og:description" content="Free Windows app for worship teams. Organize songs and chords, create PDF hymnals, plan services and present lyrics offline.">
+  <meta property="og:image" content="https://pedrolonpy.github.io/SongStage/assets/songstage-social-preview-en.png?v=2">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="SongStage for Windows showing lyrics and guitar chord diagrams">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SongStage — Your songs ready for Sunday">
+  <meta name="twitter:description" content="Free Windows app for worship teams. Organize songs and chords, create PDF hymnals, plan services and present lyrics offline.">
+  <meta name="twitter:image" content="https://pedrolonpy.github.io/SongStage/assets/songstage-social-preview-en.png?v=2">
+  <meta name="twitter:image:alt" content="SongStage for Windows showing lyrics and guitar chord diagrams">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "SongStage",
+  "alternateName": "SongStage for churches",
+  "applicationCategory": "MusicApplication",
+  "operatingSystem": "Windows 10, Windows 11",
+  "softwareVersion": "2.0.0",
+  "license": "https://opensource.org/license/mit",
+  "isAccessibleForFree": true,
+  "inLanguage": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "description": "Free Windows app for worship teams. Organize songs and chords, create PDF hymnals, plan services and present lyrics offline.",
+  "url": "https://pedrolonpy.github.io/SongStage/en/",
+  "sameAs": [
+    "https://github.com/Pedrolonpy/SongStage"
+  ],
+  "downloadUrl": "https://github.com/Pedrolonpy/SongStage/releases/latest",
+  "screenshot": [
+    "https://pedrolonpy.github.io/SongStage/assets/captura-lector.png",
+    "https://pedrolonpy.github.io/SongStage/assets/captura-biblioteca.png"
+  ],
+  "softwareRequirements": "Windows 10/11 x64, WebView2",
+  "keywords": "worship, Windows, chord charts, hymnals",
+  "featureList": [
+    "Song library",
+    "ChordPro editor",
+    "PDF hymnals and service guides",
+    "Setlists and team statistics",
+    "Audio, PDF and YouTube attachments"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "SongStage",
+  "url": "https://pedrolonpy.github.io/SongStage/en/",
+  "inLanguage": "en",
+  "description": "Free Windows app for worship teams. Organize songs and chords, create PDF hymnals, plan services and present lyrics offline."
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is SongStage an alternative to OnStage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. SongStage is a free desktop alternative for churches and worship teams using Windows. It is not affiliated with or sponsored by OnStage."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is SongStage free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. SongStage is distributed under the MIT license. Download the installer for free from GitHub Releases. No account or subscription is required."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use SongStage offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Your library, profile, service guides and events are stored locally in SQLite. YouTube previews and updates require an internet connection."
+      }
+    }
+  ]
+}
+  </script>
+  <link rel="preload" href="../assets/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../landing.css?v=languages1">
+  <script defer src="../landing.js?v=languages1"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="SongStage home">
+        <img class="logo-light" src="../assets/logo-navy.svg" alt="" width="38" height="38">
+        <img class="logo-dark" src="../assets/logo.svg" alt="" width="38" height="38">
+        <span>SongStage</span>
+      </a>
+      <div class="languages" role="group" aria-label="Language">
+        <a href="../" lang="es" hreflang="es" aria-label="Español">ES</a>
+        <a href="./" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a>
+      </div>
+      <button type="button" class="theme-toggle" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13A9 9 0 0 1 11 3.2 9 9 0 1 0 20.8 13Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
+      <button type="button" class="menu" aria-controls="nav" aria-expanded="false">Menu</button>
+      <nav id="nav" class="nav" aria-label="Main navigation">
+        <a class="nav-link" href="#funciones">Features</a>
+        <a class="nav-link" href="#capturas">Screenshots</a>
+        <a class="nav-link" href="#modulos">Modules</a>
+        <a class="nav-link" href="#preguntas">FAQ</a>
+        <a class="nav-link" href="#descargar">Download</a>
+        <a class="nav-github" href="https://github.com/Pedrolonpy/SongStage/blob/main/README.en.md" aria-label="SongStage on GitHub">
+          GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero wrap" aria-labelledby="titulo-principal">
+      <div class="hero-copy">
+        <h1 id="titulo-principal">Your <span class="cycle"><span id="word">songs</span></span><br>ready for <span class="draw">Sunday<svg aria-hidden="true" viewBox="0 0 300 22" preserveAspectRatio="none"><path pathLength="1" d="M5 17 Q115 -3 294 10 Q237 10 172 18"/></svg></span></h1>
+        <p>Organize your songs, change keys and plan your worship service with SongStage, a free desktop app for Windows.</p>
+        <div class="actions">
+          <a class="button button-primary" href="https://github.com/Pedrolonpy/SongStage/releases/latest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            Download for Windows
+          </a>
+          <a class="button button-ghost" href="#capturas">Explore the app ↓</a>
+        </div>
+        <ul class="meta" aria-label="Highlights">
+          <li>Windows 10/11 x64</li>
+          <li>Completely free</li>
+          <li>No accounts or subscriptions</li>
+          <li><a class="downloads" href="https://github.com/Pedrolonpy/SongStage/releases"><span>GitHub downloads</span></a></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <svg class="waves" aria-hidden="true" viewBox="0 0 1440 760" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="silk" x2="1" y2=".5"><stop stop-color="#369fff"/><stop offset=".5" stop-color="#8872ff"/><stop offset="1" stop-color="#ffa493"/></linearGradient>
+            <path id="wave" d="M-100 10 C340 65 285 725 819 400 S1190 30 1550 95"/>
+          </defs>
+          <g stroke="url(#silk)" fill="none" stroke-width="2">
+            <use href="#wave" transform="translate(0 0) skewY(0)"/>
+            <use href="#wave" transform="translate(0 9) skewY(-0.18)"/>
+            <use href="#wave" transform="translate(0 18) skewY(-0.36)"/>
+            <use href="#wave" transform="translate(0 27) skewY(-0.54)"/>
+            <use href="#wave" transform="translate(0 36) skewY(-0.72)"/>
+            <use href="#wave" transform="translate(0 45) skewY(-0.8999999999999999)"/>
+            <use href="#wave" transform="translate(0 54) skewY(-1.08)"/>
+            <use href="#wave" transform="translate(0 63) skewY(-1.26)"/>
+            <use href="#wave" transform="translate(0 72) skewY(-1.44)"/>
+            <use href="#wave" transform="translate(0 81) skewY(-1.6199999999999999)"/>
+            <use href="#wave" transform="translate(0 90) skewY(-1.7999999999999998)"/>
+            <use href="#wave" transform="translate(0 99) skewY(-1.98)"/>
+            <use href="#wave" transform="translate(0 108) skewY(-2.16)"/>
+            <use href="#wave" transform="translate(0 117) skewY(-2.34)"/>
+            <use href="#wave" transform="translate(0 126) skewY(-2.52)"/>
+            <use href="#wave" transform="translate(0 135) skewY(-2.6999999999999997)"/>
+            <use href="#wave" transform="translate(0 144) skewY(-2.88)"/>
+            <use href="#wave" transform="translate(0 153) skewY(-3.06)"/>
+            <use href="#wave" transform="translate(0 162) skewY(-3.2399999999999998)"/>
+            <use href="#wave" transform="translate(0 171) skewY(-3.42)"/>
+            <use href="#wave" transform="translate(0 180) skewY(-3.5999999999999996)"/>
+            <use href="#wave" transform="translate(0 189) skewY(-3.78)"/>
+            <use href="#wave" transform="translate(0 198) skewY(-3.96)"/>
+            <use href="#wave" transform="translate(0 207) skewY(-4.14)"/>
+            <use href="#wave" transform="translate(0 216) skewY(-4.32)"/>
+            <use href="#wave" transform="translate(0 225) skewY(-4.5)"/>
+            <use href="#wave" transform="translate(0 234) skewY(-4.68)"/>
+            <use href="#wave" transform="translate(0 243) skewY(-4.859999999999999)"/>
+            <use href="#wave" transform="translate(0 252) skewY(-5.04)"/>
+            <use href="#wave" transform="translate(0 261) skewY(-5.22)"/>
+            <use href="#wave" transform="translate(0 270) skewY(-5.3999999999999995)"/>
+            <use href="#wave" transform="translate(0 279) skewY(-5.58)"/>
+            <use href="#wave" transform="translate(0 288) skewY(-5.76)"/>
+            <use href="#wave" transform="translate(0 297) skewY(-5.9399999999999995)"/>
+            <use href="#wave" transform="translate(0 306) skewY(-6.12)"/>
+            <use href="#wave" transform="translate(0 315) skewY(-6.3)"/>
+            <use href="#wave" transform="translate(0 324) skewY(-6.4799999999999995)"/>
+            <use href="#wave" transform="translate(0 333) skewY(-6.66)"/>
+            <use href="#wave" transform="translate(0 342) skewY(-6.84)"/>
+            <use href="#wave" transform="translate(0 351) skewY(-7.02)"/>
+            <use href="#wave" transform="translate(0 360) skewY(-7.199999999999999)"/>
+            <use href="#wave" transform="translate(0 369) skewY(-7.38)"/>
+          </g>
+        </svg>
+        <figure class="hero-shot">
+          <img src="../assets/captura-lector.png" width="1600" height="1000" fetchpriority="high" alt="Castillo Fuerte with chords and a floating audio player">
+        </figure>
+      </div>
+    </section>
+
+    <div class="ticker" role="region" aria-label="Browse SongStage screenshots"><div class="track"></div></div>
+    <dialog class="shots" aria-labelledby="shot-title">
+      <div class="shot-bar">
+        <strong id="shot-title" aria-live="polite"></strong>
+        <button type="button" aria-label="Previous screenshot" data-step="-1">←</button>
+        <button type="button" aria-label="Next screenshot" data-step="1">→</button>
+        <button type="button" aria-label="Close screenshot" autofocus>×</button>
+      </div>
+      <a target="_blank" rel="noopener" aria-label="View full-size screenshot"><img alt=""></a>
+    </dialog>
+    <section class="section" id="funciones" aria-labelledby="titulo-funciones">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Features</p>
+          <h2 id="titulo-funciones">Everything your worship team needs</h2>
+          <p>From your song library to Sunday service, all in one app.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v18H6a2 2 0 0 1-2-2.5Z"/><path d="M8 7h7"/><path d="M8 11h7"/></svg>
+            </div>
+            <h3>An organized library</h3>
+            <p>Keep songs and chords in folders, tag your favorites and find them with search and filters. Import ChordPro, OnSong, plain text or PDFs with selectable text.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </div>
+            <h3>Chords and lyrics</h3>
+            <p>Transpose, set a capo or change keys by section. Choose letter names, solfège, Nashville numbers or Roman numerals. Edit blocks or ChordPro and rehearse with auto-scroll and a metronome.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+            </div>
+            <h3>Full-screen presentation</h3>
+            <p>Follow numbered sections and jump straight to a verse or chorus. The bottom bar keeps navigation, playback and speed controls within reach.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            </div>
+            <h3>Resources alongside the lyrics</h3>
+            <p>Attach PDFs, audio, video or YouTube links. Preview files, use the floating player or picture-in-picture, add notes and export to PDF.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+            </div>
+            <h3>Services, events and team</h3>
+            <p>Plan services with A4 PDF guides, events, setlists, templates and team roles. Track the songs you play and who participates.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>
+            </div>
+            <h3>Local storage and backups</h3>
+            <p>Keep your SQLite library on your computer. Work offline, save <code>.songstage</code> backups, create PDF hymnals and choose when to update from GitHub.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="capturas" aria-labelledby="titulo-capturas">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Real screenshots</p>
+          <h2 id="titulo-capturas">See SongStage in action</h2>
+          <p>Explore the tools behind each song, from the library to the stage.</p>
+        </div>
+        <div class="gallery">
+          <figure class="shot span-2">
+            <img src="../assets/captura-biblioteca.png" width="1600" height="1000" loading="lazy" decoding="async" alt="SongStage library with 47 imported songs">
+            <figcaption><strong>Library</strong><span>Search, filter and organize 47 songs imported from the ICEI hymnal in ChordPro format.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="../assets/captura-recursos.png" width="1600" height="1000" loading="lazy" decoding="async" alt="Audio, PDF and YouTube attachments for Castillo Fuerte">
+            <figcaption><strong>Song resources</strong><span>An MP3, a chord chart PDF and a YouTube link attached to one song.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="../assets/captura-pdf.png" width="1600" height="1000" loading="lazy" decoding="async" alt="PDF chord chart preview">
+            <figcaption><strong>Built-in PDF viewer</strong><span>Preview a chord chart without leaving SongStage.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="../assets/captura-youtube.png" width="1600" height="1000" loading="lazy" decoding="async" alt="YouTube playback in SongStage">
+            <figcaption><strong>YouTube playback</strong><span>Watch a video in the app or in picture-in-picture mode.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="../assets/captura-presentacion.png" width="1600" height="1000" loading="lazy" decoding="async" alt="Numbered sections in presentation mode">
+            <figcaption><strong>Presentation mode</strong><span>Follow lyrics, chords and song sections in full screen.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="modulos" aria-labelledby="titulo-modulos">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Modules</p>
+          <h2 id="titulo-modulos">Plan the entire service in one app</h2>
+          <p>Edit songs, build hymnals, prepare the service guide, schedule events and review team activity.</p>
+        </div>
+        <div class="module-grid">
+          <figure class="shot module">
+            <a href="../assets/captura-inicio.png" target="_blank" rel="noopener" title="Open full-size screenshot">
+              <img src="../assets/captura-inicio.png" width="1600" height="1000" loading="lazy" decoding="async" alt="Upcoming service and team on the dashboard">
+            </a>
+            <figcaption><strong>Home</strong><span>See the upcoming service, setlist, guide and team at a glance.</span></figcaption>
+          </figure>
+          <figure class="shot module">
+            <a href="../assets/captura-editor.png" target="_blank" rel="noopener" title="Open full-size screenshot">
+              <img src="../assets/captura-editor.png" width="1600" height="1000" loading="lazy" decoding="async" alt="ChordPro blocks with live preview">
+            </a>
+            <figcaption><strong>Song editor</strong><span>Edit blocks or ChordPro with a live preview. Import ChordPro, OnSong, text or PDF files.</span></figcaption>
+          </figure>
+          <figure class="shot module">
+            <a href="../assets/captura-himnario.png" target="_blank" rel="noopener" title="Open full-size screenshot">
+              <img src="../assets/captura-himnario.png" width="1600" height="1000" loading="lazy" decoding="async" alt="Hymnal cover with eight songs selected">
+            </a>
+            <figcaption><strong>PDF hymnals</strong><span>Choose and arrange songs, then preview the finished hymnal before exporting.</span></figcaption>
+          </figure>
+          <figure class="shot module">
+            <a href="../assets/captura-guia.png" target="_blank" rel="noopener" title="Open full-size screenshot">
+              <img src="../assets/captura-guia.png" width="1600" height="1000" loading="lazy" decoding="async" alt="Service guide with a live A4 preview">
+            </a>
+            <figcaption><strong>Service guides</strong><span>Plan the opening, songs, reflection and announcements with a live A4 preview.</span></figcaption>
+          </figure>
+          <figure class="shot module">
+            <a href="../assets/captura-evento.png" target="_blank" rel="noopener" title="Open full-size screenshot">
+              <img src="../assets/captura-evento.png" width="1600" height="1000" loading="lazy" decoding="async" alt="Event with setlist and assigned team">
+            </a>
+            <figcaption><strong>Events and setlists</strong><span>Organize songs, service segments, team members, rehearsals and reminders. Export your setlist to PDF.</span></figcaption>
+          </figure>
+          <figure class="shot module">
+            <a href="../assets/captura-estadisticas.png" target="_blank" rel="noopener" title="Open full-size screenshot">
+              <img src="../assets/captura-estadisticas.png" width="1600" height="1000" loading="lazy" decoding="async" alt="Song and team activity statistics">
+            </a>
+            <figcaption><strong>Statistics</strong><span>Track song usage, team participation and repertoire rotation over time.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="onstage" aria-labelledby="titulo-onstage">
+      <div class="wrap">
+        <div class="alt-card">
+          <div class="alt-copy">
+            <p class="eyebrow">OnStage alternative</p>
+            <h2 id="titulo-onstage">SongStage is a free alternative to OnStage</h2>
+            <p>Keep your chord charts, service guides, events and resources together on your Windows PC. Your worship team can work offline.</p>
+            <p class="alt-note">OnStage is an independent product. SongStage is not affiliated with or sponsored by OnStage.</p>
+          </div>
+          <ul class="alt-points">
+            <li><strong>Free</strong><span>No accounts or subscriptions.</span></li>
+            <li><strong>Windows desktop</strong><span>Built with Tauri 2 and WebView2.</span></li>
+            <li><strong>Local library</strong><span>SQLite storage, .songstage backups and offline access.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="preguntas" aria-labelledby="titulo-preguntas">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Frequently asked questions</p>
+          <h2 id="titulo-preguntas">Before you download</h2>
+          <p>Learn about pricing, offline access and Windows support.</p>
+        </div>
+        <div class="faq-grid">
+          <details class="faq-item" open>
+            <summary>Is SongStage an alternative to OnStage?</summary>
+            <p>Yes. SongStage is a free desktop alternative for churches and worship teams using Windows. It is not affiliated with or sponsored by OnStage.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is SongStage free?</summary>
+            <p>Yes. SongStage is distributed under the MIT license. Download the installer for free from GitHub Releases. No account or subscription is required.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I use SongStage offline?</summary>
+            <p>Yes. Your library, profile, service guides and events are stored locally in SQLite. YouTube previews and updates require an internet connection.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section download-section" id="descargar" aria-labelledby="titulo-descargar">
+      <div class="wrap">
+        <div class="download-card">
+          <img class="download-logo logo-light" src="../assets/logo-navy.svg" width="60" height="60" alt="">
+          <img class="download-logo logo-dark" src="../assets/logo.svg" width="60" height="60" alt="">
+          <p class="eyebrow">Windows 10/11 x64</p>
+          <h2 id="titulo-descargar">Bring your songs to SongStage</h2>
+          <p>Download the free installer from GitHub Releases. Your data stays on your computer.</p>
+          <div class="actions">
+            <a class="button button-primary" href="https://github.com/Pedrolonpy/SongStage/releases/latest">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+              Download SongStage
+            </a>
+            <a class="button button-ghost" href="https://github.com/Pedrolonpy/SongStage/blob/main/README.en.md">View repository</a>
+          </div>
+          <p class="note">Your library works offline. YouTube previews and updates require an internet connection.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="./" aria-label="SongStage home">
+        <img class="logo-light" src="../assets/logo-navy.svg" alt="" width="38" height="38">
+        <img class="logo-dark" src="../assets/logo.svg" alt="" width="38" height="38">
+        <span>SongStage</span>
+      </a>
+      <p>Made for churches and worship teams.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Pedrolonpy/SongStage/blob/main/README.en.md">GitHub</a>
+        <a href="https://github.com/Pedrolonpy/SongStage/releases/latest">Releases</a>
+        <a href="https://github.com/Pedrolonpy/SongStage/blob/main/LICENSE">MIT license</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
