@@ -174,7 +174,7 @@ h1{font-size:9.6vw;line-height:1.2}
 .hero-copy,.hero-shot,.gallery.enhanced figure:not([hidden]),details[open] p,.enter{animation:rise .62s cubic-bezier(.22,1,.36,1) both}
 .hero-shot{animation-delay:.15s}
 .draw path{stroke-dasharray:1;animation:draw .85s .35s ease both}
-.track{animation:travel 38s linear infinite}
+.track{animation:travel 78s linear infinite}
 .ticker:hover .track{animation-play-state:paused}
 .waves{animation:drift 7s ease-in-out infinite alternate}
 }

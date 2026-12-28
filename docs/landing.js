@@ -65,12 +65,32 @@ gallery.classList.add('enhanced')
 show(0)
 
 const track = document.querySelector('.track')
-const labels = ['Biblioteca','Acordes','Presentación','Recursos','Eventos','Copias locales']
-document.querySelectorAll('.feature-icon svg').forEach((icon,i) => {
+const featureIcons = document.querySelectorAll('.feature-icon svg')
+const tickerItems = [
+  ['Biblioteca', featureIcons[0]],
+  ['Guía de cultos', 'M5 3h14v18H5z M8 8l1 1 2-2 M14 8h2 M8 13h8 M8 17h5'],
+  ['Crea tu himnario', 'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15 M16 14V9l3-1 M16 14a1.5 1.5 0 1 1-3 0 1.5 1.5 0 1 1 3 0'],
+  ['Acordes', featureIcons[1]],
+  ['Transposición', 'M6 20V4m-4 4 4-4 4 4 M18 4v16m-4-4 4 4 4-4'],
+  ['Metrónomo', 'M3 21 9 3h5l2 6m2 6 2 6H3 M10 17 21 5 M6 17h11'],
+  ['Presentación', featureIcons[2]],
+  ['Recursos', featureIcons[3]],
+  ['Eventos', featureIcons[4]],
+  ['Exportar a PDF', 'M14 2H5v20h14V7z M14 2v5h5 M12 10v8m-3-3 3 3 3-3'],
+  ['Estadísticas', 'M3 3v18h18 M8 16v-5 M13 16V5 M18 16V8'],
+  ['Copias locales', featureIcons[5]],
+]
+for (const [label, source] of tickerItems) {
+  const icon = typeof source === 'string' ? featureIcons[0].cloneNode(false) : source.cloneNode(true)
+  if (typeof source === 'string') {
+    const path = document.createElementNS(icon.namespaceURI, 'path')
+    path.setAttribute('d', source)
+    icon.append(path)
+  }
   const item = document.createElement('span')
-  item.append(icon.cloneNode(true),labels[i])
+  item.append(icon,label)
   track.append(item)
-})
+}
 for (const item of [...track.children]) track.append(item.cloneNode(true))
 
 const motion = matchMedia('(prefers-reduced-motion: reduce)')
