@@ -105,8 +105,8 @@
   }
   </script>
   <link rel="preload" href="assets/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="landing.css?v=languages1">
-  <script defer src="landing.js?v=languages1"></script>
+  <link rel="stylesheet" href="landing.css?v=stage21a">
+  <script defer src="landing.js?v=stage21a"></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -116,7 +116,7 @@
       <a class="brand" href="./" aria-label="SongStage, inicio">
         <img class="logo-light" src="assets/logo-navy.svg" alt="" width="38" height="38">
         <img class="logo-dark" src="assets/logo.svg" alt="" width="38" height="38">
-        <span>SongStage</span>
+        <span>Song<b class="stage-name">Stage</b></span>
       </a>
       <div class="languages" role="group" aria-label="Idioma">
         <a href="./" lang="es" hreflang="es" aria-label="Español" aria-current="page">ES</a>
@@ -130,6 +130,7 @@
       <nav id="nav" class="nav" aria-label="Navegación principal">
         <a class="nav-link" href="#funciones">Funciones</a>
         <a class="nav-link" href="#capturas">Capturas</a>
+        <a class="nav-link" href="#novedades">Novedades</a>
         <a class="nav-link" href="#modulos">Módulos</a>
         <a class="nav-link" href="#preguntas">Preguntas</a>
         <a class="nav-link" href="#descargar">Descargar</a>
@@ -144,12 +145,13 @@
   <main id="contenido">
     <section class="hero wrap" aria-labelledby="titulo-principal">
       <div class="hero-copy">
+        <a class="coming" href="#novedades">Próximamente · SongStage 2.1 <span aria-hidden="true">↓</span></a>
         <h1 id="titulo-principal">Tu <span class="cycle"><span id="word">repertorio</span></span><br>listo para el <span class="draw">domingo<svg aria-hidden="true" viewBox="0 0 300 22" preserveAspectRatio="none"><path pathLength="1" d="M5 17 Q115 -3 294 10 Q237 10 172 18"/></svg></span></h1>
         <p>Organiza tus canciones, cambia la tonalidad y prepara la guía de culto con SongStage, la app gratuita para Windows.</p>
         <div class="actions">
           <a class="button button-primary" href="https://github.com/Pedrolonpy/SongStage/releases/latest">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-            Descargar para Windows
+            Descargar 2.0 para Windows
           </a>
           <a class="button button-ghost" href="#capturas">Explorar la app ↓</a>
         </div>
@@ -212,7 +214,8 @@
           </g>
         </svg>
         <figure class="hero-shot">
-          <img src="assets/captura-lector.png" width="1600" height="1000" fetchpriority="high" alt="Lector de SongStage con la canción Castillo Fuerte, sus acordes y el reproductor flotante del MP3 adjunto">
+          <a href="assets/avance-inicio.png" target="_blank" rel="noopener"><img width="1920" height="1032" src="assets/avance-inicio.png" fetchpriority="high" alt="Inicio de SongStage 2.1 con el selector entre SongStage y ProStage"></a>
+          <figcaption>Vista previa de SongStage 2.1 para Windows</figcaption>
         </figure>
       </div>
     </section>
@@ -227,6 +230,26 @@
       </div>
       <a target="_blank" rel="noopener" aria-label="Ver captura en tamaño original"><img alt=""></a>
     </dialog>
+    <section class="section wrap upcoming" id="novedades" aria-labelledby="upcoming-title">
+      <div class="section-head">
+        <p class="eyebrow">SongStage 2.1 · Próximamente</p>
+        <h2 id="upcoming-title">Un vistazo a lo que viene</h2>
+        <p>Explora las novedades de la próxima versión de Windows. La descarga actual sigue siendo SongStage 2.0.</p>
+      </div>
+      <div class="updates">
+        <div class="update-buttons" role="group" aria-label="Novedades de la versión 2.1">
+          <button type="button" aria-pressed="true" aria-controls="shot-biblioteca"><strong>Biblioteca</strong><span>Busca por título, artista o letra y pasa de tus favoritas a tus carpetas desde la barra lateral.</span></button>
+          <button type="button" aria-pressed="false" aria-controls="shot-afinador"><strong>Afinador</strong><span>Elige el instrumento, activa el micrófono y toca una cuerda. Songy te ayuda a reconocer cuándo está afinada.</span></button>
+          <button type="button" aria-pressed="false" aria-controls="shot-prostage"><strong>ProStage</strong><span>Desde el nuevo selector puedes conocer ProStage. La proyección de letras sigue en desarrollo.</span></button>
+        </div>
+        <div class="update-images">
+          <a id="shot-biblioteca" href="assets/avance-biblioteca.png" target="_blank" rel="noopener"><img loading="lazy" width="1920" height="1032" src="assets/avance-biblioteca.png" alt="Ampliar captura de Biblioteca en Windows"></a>
+          <a id="shot-afinador" href="assets/avance-afinador.png" target="_blank" rel="noopener" hidden><img loading="lazy" width="1240" height="790" src="assets/avance-afinador.png" alt="Ampliar captura de Afinador en Windows"></a>
+          <a id="shot-prostage" href="assets/avance-prostage.png" target="_blank" rel="noopener" hidden><img loading="lazy" width="1920" height="1032" src="assets/avance-prostage.png" alt="Ampliar captura de ProStage en Windows"></a>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="funciones" aria-labelledby="titulo-funciones">
       <div class="wrap">
         <div class="section-head">
@@ -285,10 +308,14 @@
       <div class="wrap">
         <div class="section-head">
           <p class="eyebrow">Capturas reales</p>
-          <h2 id="titulo-capturas">Así se ve SongStage</h2>
+          <h2 id="titulo-capturas">Así se ve SongStage 2.0</h2>
           <p>Recorre las herramientas que acompañan cada canción, desde la biblioteca hasta el escenario.</p>
         </div>
         <div class="gallery">
+          <figure class="shot">
+            <img src="assets/captura-lector.png" width="1600" height="1000" loading="lazy" decoding="async" alt="Lector con acordes y reproductor flotante">
+            <figcaption><strong>Lector</strong><span>Sigue la letra y los acordes mientras escuchas el audio de referencia.</span></figcaption>
+          </figure>
           <figure class="shot span-2">
             <img src="assets/captura-biblioteca.png" width="1600" height="1000" loading="lazy" decoding="async" alt="Biblioteca de SongStage con 47 canciones del cancionero ICEI importadas desde ChordPro">
             <figcaption><strong>Biblioteca</strong><span>47 canciones del cancionero ICEI importadas desde ChordPro, con búsqueda, carpetas y filtros.</span></figcaption>
@@ -429,7 +456,7 @@
       <a class="brand" href="./" aria-label="SongStage, inicio">
         <img class="logo-light" src="assets/logo-navy.svg" alt="" width="38" height="38">
         <img class="logo-dark" src="assets/logo.svg" alt="" width="38" height="38">
-        <span>SongStage</span>
+        <span>Song<b class="stage-name">Stage</b></span>
       </a>
       <p>Hecho para iglesias y equipos de alabanza.</p>
       <div class="footer-links">

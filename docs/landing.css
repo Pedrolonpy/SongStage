@@ -210,3 +210,26 @@ html:has(.shots[open]){overflow:hidden}
 @media(max-width:480px){.header-inner .brand span{display:none}.header-inner .menu{padding:9px 12px}.meta li:has(.downloads){width:100%;text-align:center}.meta li:has(.downloads):before{display:none}}
 
 @media(max-width:385px){.meta li:nth-child(3){width:100%;text-align:center}.meta li:nth-child(3):before{display:none}}
+.stage-name{font-weight:inherit;color:var(--blue)}
+.coming{display:inline-flex;align-items:center;gap:10px;color:var(--blue);background:var(--soft);border:1px solid var(--line);border-radius:30px;font-weight:650;padding:7px 16px;font-size:14px;margin-bottom:22px}
+.coming span{transition:transform .22s}
+.coming:hover span{transform:translateY(3px)}
+.hero-shot figcaption{color:var(--muted);font-size:14px;padding:9px 0 2px}
+.hero-shot a,.update-images a{cursor:zoom-in}
+.upcoming{padding-bottom:0}
+.updates{display:grid;grid-template-columns:minmax(280px,1fr) 2fr;align-items:center;gap:28px}
+.update-buttons{display:grid;gap:9px}
+.update-buttons button{text-align:left;padding:18px 20px;border-radius:20px;border:1px solid transparent;transition:background .2s,border-color .2s}
+.update-buttons button:hover{background:var(--soft)}
+.update-buttons button[aria-pressed=true]{background:var(--soft);border-color:var(--blue)}
+.update-buttons strong{display:block;font-size:20px;letter-spacing:-.04em;margin-bottom:5px}
+.update-buttons button[aria-pressed=true] strong{color:var(--blue)}
+.update-buttons span{display:block;font-size:15px;line-height:1.5;color:var(--muted)}
+.update-images{padding:9px;background:var(--soft);border-radius:21px;border:1px solid var(--line);aspect-ratio:1.56;display:grid;align-items:center}
+.update-images img{width:100%;border-radius:13px}
+@media(prefers-reduced-motion:no-preference){.update-images a:not([hidden]){animation:rise .35s ease-out}}
+@media(min-width:1001px) and (max-width:1190px){.header-inner .nav{gap:14px}.nav-github{padding:8px 12px}}
+@media(max-width:900px){.updates{grid-template-columns:1fr;gap:16px}.update-buttons{display:flex;gap:4px;flex-wrap:wrap;justify-content:center}.update-buttons button{padding:9px 12px}.update-buttons strong{font-size:14px;margin:0}.update-buttons span{display:none}.update-detail{width:100%;font-size:15px;color:var(--muted);text-align:center;min-height:4.7em;margin-top:10px}}
+@media(min-width:901px){.update-detail{display:none}}
+main{overflow-x:clip}
+@media(max-width:620px){.actions .button{padding-inline:12px}}

@@ -185,3 +185,28 @@ if ('IntersectionObserver' in window) {
   document.querySelectorAll('.section-head,.feature,.module,.alt-card,.download-card').forEach(el => reveal.observe(el))
 }
 document.documentElement.classList.add('interactive')
+
+// The preview follows the site theme independently of the operating system.
+const preview = document.querySelector('.hero-shot a')
+function updatePreview() {
+  const suffix = root.dataset.theme === 'light' ? '-claro' : ''
+  const src = (english ? '../' : '') + 'assets/avance-inicio' + suffix + '.png'
+  preview.href = src
+  preview.querySelector('img').src = src
+}
+updatePreview()
+new MutationObserver(updatePreview).observe(root, { attributes:true, attributeFilter:['data-theme'] })
+const choices = document.querySelectorAll('.update-buttons button')
+const detail = document.createElement('p')
+detail.className = 'update-detail'
+detail.setAttribute('aria-live','polite')
+document.querySelector('.update-buttons').append(detail)
+function selectPreview(selected) {
+  choices.forEach(choice => {
+    choice.setAttribute('aria-pressed', String(selected === choice))
+    document.getElementById(choice.getAttribute('aria-controls')).hidden = selected !== choice
+  })
+  detail.textContent = selected.querySelector('span').textContent
+}
+choices.forEach(choice => choice.addEventListener('click', () => selectPreview(choice)))
+selectPreview(choices[0])

@@ -127,8 +127,8 @@
 }
   </script>
   <link rel="preload" href="../assets/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../landing.css?v=languages1">
-  <script defer src="../landing.js?v=languages1"></script>
+  <link rel="stylesheet" href="../landing.css?v=stage21a">
+  <script defer src="../landing.js?v=stage21a"></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Skip to content</a>
@@ -138,7 +138,7 @@
       <a class="brand" href="./" aria-label="SongStage home">
         <img class="logo-light" src="../assets/logo-navy.svg" alt="" width="38" height="38">
         <img class="logo-dark" src="../assets/logo.svg" alt="" width="38" height="38">
-        <span>SongStage</span>
+        <span>Song<b class="stage-name">Stage</b></span>
       </a>
       <div class="languages" role="group" aria-label="Language">
         <a href="../" lang="es" hreflang="es" aria-label="Español">ES</a>
@@ -152,6 +152,7 @@
       <nav id="nav" class="nav" aria-label="Main navigation">
         <a class="nav-link" href="#funciones">Features</a>
         <a class="nav-link" href="#capturas">Screenshots</a>
+        <a class="nav-link" href="#novedades">What’s new</a>
         <a class="nav-link" href="#modulos">Modules</a>
         <a class="nav-link" href="#preguntas">FAQ</a>
         <a class="nav-link" href="#descargar">Download</a>
@@ -166,12 +167,13 @@
   <main id="contenido">
     <section class="hero wrap" aria-labelledby="titulo-principal">
       <div class="hero-copy">
+        <a class="coming" href="#novedades">Coming soon · SongStage 2.1 <span aria-hidden="true">↓</span></a>
         <h1 id="titulo-principal">Your <span class="cycle"><span id="word">songs</span></span><br>ready for <span class="draw">Sunday<svg aria-hidden="true" viewBox="0 0 300 22" preserveAspectRatio="none"><path pathLength="1" d="M5 17 Q115 -3 294 10 Q237 10 172 18"/></svg></span></h1>
         <p>Organize your songs, change keys and plan your worship service with SongStage, a free desktop app for Windows.</p>
         <div class="actions">
           <a class="button button-primary" href="https://github.com/Pedrolonpy/SongStage/releases/latest">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-            Download for Windows
+            Download 2.0 for Windows
           </a>
           <a class="button button-ghost" href="#capturas">Explore the app ↓</a>
         </div>
@@ -234,7 +236,8 @@
           </g>
         </svg>
         <figure class="hero-shot">
-          <img src="../assets/captura-lector.png" width="1600" height="1000" fetchpriority="high" alt="Castillo Fuerte with chords and a floating audio player">
+          <a href="../assets/avance-inicio.png" target="_blank" rel="noopener"><img width="1920" height="1032" src="../assets/avance-inicio.png" fetchpriority="high" alt="SongStage 2.1 home screen with the SongStage and ProStage switcher"></a>
+          <figcaption>SongStage 2.1 preview for Windows</figcaption>
         </figure>
       </div>
     </section>
@@ -249,6 +252,26 @@
       </div>
       <a target="_blank" rel="noopener" aria-label="View full-size screenshot"><img alt=""></a>
     </dialog>
+    <section class="section wrap upcoming" id="novedades" aria-labelledby="upcoming-title">
+      <div class="section-head">
+        <p class="eyebrow">SongStage 2.1 · Coming soon</p>
+        <h2 id="upcoming-title">A look at what’s next</h2>
+        <p>Explore the next Windows release. The current download is still SongStage 2.0.</p>
+      </div>
+      <div class="updates">
+        <div class="update-buttons" role="group" aria-label="Version 2.1 highlights">
+          <button type="button" aria-pressed="true" aria-controls="shot-biblioteca"><strong>Library</strong><span>Search by title, artist or lyrics. Jump between favorites and folders in the sidebar.</span></button>
+          <button type="button" aria-pressed="false" aria-controls="shot-afinador"><strong>Tuner</strong><span>Choose your instrument, turn on the microphone and play a string. Songy helps you see when it’s in tune.</span></button>
+          <button type="button" aria-pressed="false" aria-controls="shot-prostage"><strong>ProStage</strong><span>Meet ProStage in the new workspace switcher. Lyrics projection is still in development.</span></button>
+        </div>
+        <div class="update-images">
+          <a id="shot-biblioteca" href="../assets/avance-biblioteca.png" target="_blank" rel="noopener"><img loading="lazy" width="1920" height="1032" src="../assets/avance-biblioteca.png" alt="View full Library screenshot on Windows"></a>
+          <a id="shot-afinador" href="../assets/avance-afinador.png" target="_blank" rel="noopener" hidden><img loading="lazy" width="1240" height="790" src="../assets/avance-afinador.png" alt="View full Tuner screenshot on Windows"></a>
+          <a id="shot-prostage" href="../assets/avance-prostage.png" target="_blank" rel="noopener" hidden><img loading="lazy" width="1920" height="1032" src="../assets/avance-prostage.png" alt="View full ProStage screenshot on Windows"></a>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="funciones" aria-labelledby="titulo-funciones">
       <div class="wrap">
         <div class="section-head">
@@ -307,10 +330,14 @@
       <div class="wrap">
         <div class="section-head">
           <p class="eyebrow">Real screenshots</p>
-          <h2 id="titulo-capturas">See SongStage in action</h2>
+          <h2 id="titulo-capturas">See SongStage 2.0 in action</h2>
           <p>Explore the tools behind each song, from the library to the stage.</p>
         </div>
         <div class="gallery">
+          <figure class="shot">
+            <img src="../assets/captura-lector.png" width="1600" height="1000" loading="lazy" decoding="async" alt="Chord chart and floating audio player">
+            <figcaption><strong>Reader</strong><span>Follow the lyrics and chords while listening to a reference track.</span></figcaption>
+          </figure>
           <figure class="shot span-2">
             <img src="../assets/captura-biblioteca.png" width="1600" height="1000" loading="lazy" decoding="async" alt="SongStage library with 47 imported songs">
             <figcaption><strong>Library</strong><span>Search, filter and organize 47 songs imported from the ICEI hymnal in ChordPro format.</span></figcaption>
@@ -451,7 +478,7 @@
       <a class="brand" href="./" aria-label="SongStage home">
         <img class="logo-light" src="../assets/logo-navy.svg" alt="" width="38" height="38">
         <img class="logo-dark" src="../assets/logo.svg" alt="" width="38" height="38">
-        <span>SongStage</span>
+        <span>Song<b class="stage-name">Stage</b></span>
       </a>
       <p>Made for churches and worship teams.</p>
       <div class="footer-links">
