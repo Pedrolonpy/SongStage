@@ -10,17 +10,28 @@
 
 <p align="center">
   <a href="https://github.com/Pedrolonpy/SongStage/releases/latest"><strong>Download for Windows</strong></a> ·
+  <a href="https://pedrolonpy.github.io/SongStage/en/#android"><strong>Download for Android</strong></a> ·
   <a href="https://pedrolonpy.github.io/SongStage/en/">Website</a> ·
   <a href="https://github.com/Pedrolonpy/SongStage/issues">Report an issue</a>
 </p>
 
-**SongStage** is a completely free alternative to OnStage for churches and worship teams. Organize your songs, rehearse in your team's key and plan the order of service in one desktop app. It works offline without accounts or subscriptions.
+**SongStage** is a completely free alternative to OnStage for churches and worship teams. Organize your songs, rehearse in your team's key and plan the order of service in one app for Windows and Android. It works offline without accounts or subscriptions.
 
 ## Getting started
 
+### Windows
 1. Download the .exe installer from the [latest release](https://github.com/Pedrolonpy/SongStage/releases/latest) for **64-bit Windows 10 or 11**.
 2. Run it under your Windows account. You don't need administrator privileges. The installer can download WebView2 if it's missing.
 3. Open **Canciones → Nueva canción** (Songs → New song) to write your first song or import your library.
+
+### Android
+
+SongStage 2.1.1 is available as an APK for **Android 7.0 or newer**, tested on Android 8.0 with Chrome/WebView 101. Choose the build for your phone:
+
+- **For most phones (64-bit, arm64):** [download APK](https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-Android-2.1.1-Telefonos-modernos-64bits-arm64.apk). Recommended for most current phones.
+- **For older phones (32-bit, armv7):** [download APK](https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-Android-2.1.1-Telefonos-antiguos-32bits-armv7.apk). Use it on 32-bit models such as the Samsung Galaxy J5 Prime.
+
+If you are not sure which one to choose, try **For most phones** first. If Android does not install it, download **For older phones**. Inside the app, updates choose the compatible variant automatically. The APK is installed outside the Play Store.
 
 ## From rehearsal to Sunday
 
@@ -56,10 +67,14 @@
 | :---: | :---: |
 | <img src="docs/assets/captura-inicio.png" width="460" alt="Home" /> | <img src="docs/assets/captura-pdf.png" width="460" alt="PDF preview" /> |
 
+| SongStage for Android | Service Guide filters |
+| :---: | :---: |
+| <img src="docs/assets/android-inicio.png" width="230" alt="SongStage Home on Android with the First steps button" /> | <img src="docs/assets/android-guia.png" width="230" alt="Service Guide filters and date on Android" /> |
+
 </details>
 
 ## Your data and backups
 
-SongStage stores your library, profile, guides and events locally in SQLite. To move them to another PC, open **Ajustes → Copias de seguridad** (Settings → Backups), export a .songstage backup and restore it on the other computer. Transfer linked external files separately. YouTube previews and updates require internet access.
+SongStage stores your library, profile, guides and events locally in SQLite on your device. To move them to another PC, open **Ajustes → Copias de seguridad** (Settings → Backups), export a .songstage backup and restore it on the other computer. Transfer linked external files separately. YouTube previews and updates require internet access.
 
-This repository hosts the official website and published installers. The desktop application's source code is maintained separately. SongStage is independent of OnStage and is not sponsored by it. [MIT license](LICENSE).
+This repository hosts the official website and published installers and APKs. The desktop application's source code is maintained separately. SongStage is independent of OnStage and is not sponsored by it. [MIT license](LICENSE).

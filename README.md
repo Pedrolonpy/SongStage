@@ -10,17 +10,28 @@
 
 <p align="center">
   <a href="https://github.com/Pedrolonpy/SongStage/releases/latest"><strong>Descargar para Windows</strong></a> ·
+  <a href="https://pedrolonpy.github.io/SongStage/#android"><strong>Descargar para Android</strong></a> ·
   <a href="https://pedrolonpy.github.io/SongStage/">Sitio oficial</a> ·
   <a href="https://github.com/Pedrolonpy/SongStage/issues">Reportar un problema</a>
 </p>
 
-**SongStage** es una alternativa totalmente gratuita a OnStage para iglesias y equipos de alabanza. Organiza tu repertorio, ensaya en la tonalidad de tu equipo y prepara el orden del culto desde una sola aplicación de escritorio. Funciona sin conexión, sin cuentas y sin suscripciones.
+**SongStage** es una alternativa totalmente gratuita a OnStage para iglesias y equipos de alabanza. Organiza tu repertorio, ensaya en la tonalidad de tu equipo y prepara el orden del culto desde una sola aplicación para Windows y Android. Funciona sin conexión, sin cuentas y sin suscripciones.
 
 ## Primeros pasos
 
+### Windows
 1. Descarga el instalador .exe de la [última versión](https://github.com/Pedrolonpy/SongStage/releases/latest) para **Windows 10 u 11 de 64 bits**.
 2. Ejecútalo con tu cuenta de Windows. No necesitas permisos de administrador. Si falta WebView2, el instalador puede descargarlo.
 3. Abre **Canciones → Nueva canción** para escribir tu primera canción o importar tu repertorio.
+
+### Android
+
+SongStage 2.1.1 está disponible como APK para **Android 7.0 o superior**, probada en Android 8.0 y Chrome/WebView 101. Elige la variante según tu teléfono:
+
+- **Para la mayoría de teléfonos (64 bits, arm64):** [descargar APK](https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-Android-2.1.1-Telefonos-modernos-64bits-arm64.apk). Es la recomendada para la mayoría de teléfonos actuales.
+- **Para teléfonos antiguos (32 bits, armv7):** [descargar APK](https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-Android-2.1.1-Telefonos-antiguos-32bits-armv7.apk). Úsala en modelos de 32 bits, como el Samsung Galaxy J5 Prime.
+
+Si no sabes cuál elegir, intenta primero la de **la mayoría de teléfonos**. Si Android no la instala, descarga la de **teléfonos antiguos**. Dentro de la app, las actualizaciones eligen solas la variante compatible. La APK se instala fuera de Play Store.
 
 ## Del ensayo al domingo
 
@@ -56,10 +67,14 @@
 | :---: | :---: |
 | <img src="docs/assets/captura-inicio.png" width="460" alt="Inicio" /> | <img src="docs/assets/captura-pdf.png" width="460" alt="Vista previa de PDF" /> |
 
+| SongStage para Android | Filtros de Guías de Culto |
+| :---: | :---: |
+| <img src="docs/assets/android-inicio.png" width="230" alt="Inicio de SongStage en Android con el botón de Primeros pasos" /> | <img src="docs/assets/android-guia.png" width="230" alt="Filtros y fecha de Guías de Culto en Android" /> |
+
 </details>
 
 ## Tus datos y copias de seguridad
 
-SongStage guarda la biblioteca, el perfil, las guías y los eventos en SQLite en tu equipo. Para trasladarlos a otra PC, abre **Ajustes → Copias de seguridad**, exporta una copia .songstage y restáurala en el otro equipo. Los archivos externos vinculados se trasladan por separado. Las vistas previas de YouTube y las actualizaciones requieren Internet.
+SongStage guarda la biblioteca, el perfil, las guías y los eventos en SQLite en tu equipo o teléfono. Para trasladarlos a otra PC, abre **Ajustes → Copias de seguridad**, exporta una copia .songstage y restáurala en el otro equipo. Los archivos externos vinculados se trasladan por separado. Las vistas previas de YouTube y las actualizaciones requieren Internet.
 
-Este repositorio contiene el sitio oficial y los instaladores publicados. El código fuente de la aplicación de escritorio se mantiene por separado. SongStage es independiente de OnStage y no cuenta con su patrocinio. [Licencia MIT](LICENSE).
+Este repositorio contiene el sitio oficial y los instaladores y APK publicados. El código fuente de la aplicación se mantiene por separado. SongStage es independiente de OnStage y no cuenta con su patrocinio. [Licencia MIT](LICENSE).

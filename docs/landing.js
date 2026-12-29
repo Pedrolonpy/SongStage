@@ -197,7 +197,7 @@ if ('IntersectionObserver' in window) {
       reveal.unobserve(entry.target)
     }
   })
-  document.querySelectorAll('.section-head,.feature,.module,.alt-card,.download-card').forEach(el => reveal.observe(el))
+  document.querySelectorAll('.section-head,.feature,.module,.alt-card,.download-card,.android-shot').forEach(el => reveal.observe(el))
 }
 document.documentElement.classList.add('interactive')
 

@@ -19,7 +19,7 @@ code{font-family:inherit}
 .theme-toggle svg{width:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .theme-toggle:hover{background:var(--soft);color:var(--blue)}
 .theme-toggle[aria-pressed=false] .sun,.theme-toggle[aria-pressed=true] .moon{display:none}
-@media(min-width:1001px){
+@media(min-width:1121px){
   .header-inner .nav{order:1;margin-left:auto}
   .theme-toggle:not([hidden]){order:2;margin:0 0 0 14px}
 }
@@ -136,7 +136,7 @@ details p{padding:14px 32px 0 0}
 .download-card{text-align:center;border-radius:34px;padding:68px 20px;background:radial-gradient(ellipse at bottom left,#b8e8ff,transparent 66%),linear-gradient(125deg,#eff8ff,#e4e6ff)}
 .download-card p{margin:16px auto;max-width:600px}
 .footer-inner{gap:24px;padding:40px 0;flex-wrap:wrap}
-@media(max-width:1000px){
+@media(max-width:1120px){
 .interactive .menu{display:block}
 .nav{flex-direction:column;align-items:stretch;gap:0;padding-bottom:16px;width:100%}
 .interactive .menu[aria-expanded=false]+.nav{display:none}
@@ -205,8 +205,8 @@ html:has(.shots[open]){overflow:hidden}
 .languages a:hover,.downloads:hover{color:var(--blue)}
 .languages [aria-current]{color:var(--blue);background:var(--page);box-shadow:0 1px 5px #0d11201a}
 .downloads{color:var(--blue);font-weight:700;font-variant-numeric:tabular-nums}
-@media(min-width:1001px){.languages{order:2;margin-left:20px}}
-@media(max-width:1000px){.theme-toggle:not([hidden]){margin-left:8px}}
+@media(min-width:1121px){.languages{order:2;margin-left:20px}}
+@media(max-width:1120px){.theme-toggle:not([hidden]){margin-left:8px}}
 @media(max-width:480px){.header-inner .brand span{display:none}.header-inner .menu{padding:9px 12px}.meta li:has(.downloads){width:100%;text-align:center}.meta li:has(.downloads):before{display:none}}
 
 @media(max-width:385px){.meta li:nth-child(3){width:100%;text-align:center}.meta li:nth-child(3):before{display:none}}
@@ -228,7 +228,7 @@ html:has(.shots[open]){overflow:hidden}
 .update-images{padding:9px;background:var(--soft);border-radius:21px;border:1px solid var(--line);aspect-ratio:1.56;display:grid;align-items:center}
 .update-images img{width:100%;border-radius:13px}
 @media(prefers-reduced-motion:no-preference){.update-images a:not([hidden]){animation:rise .35s ease-out}}
-@media(min-width:1001px) and (max-width:1190px){.header-inner .nav{gap:14px}.nav-github{padding:8px 12px}}
+@media(min-width:1121px) and (max-width:1360px){.header-inner .nav{gap:14px}.nav-github{padding:8px 12px}}
 @media(max-width:900px){.updates{grid-template-columns:1fr;gap:16px}.update-buttons{display:flex;gap:4px;flex-wrap:wrap;justify-content:center}.update-buttons button{padding:9px 12px}.update-buttons strong{font-size:14px;margin:0}.update-buttons span{display:none}.update-detail{width:100%;font-size:15px;color:var(--muted);text-align:center;min-height:4.7em;margin-top:10px}}
 @media(min-width:901px){.update-detail{display:none}}
 main{overflow-x:clip}
@@ -247,3 +247,43 @@ main{overflow-x:clip}
 [data-theme=dark] .k0{color:#66e2ba}[data-theme=dark] .k2{color:#dab0ff}
 @media(max-width:600px){.release summary{gap:9px}.release ul{padding:0 0 0 20px}.kind{min-width:68px;font-size:11px;padding:5px}}
 @media(prefers-reduced-motion:no-preference){.release details[open] ul{animation:rise .26s ease-out both}}
+
+/* SongStage para Android: una sección propia para explicar las dos variantes. */
+.android-section{overflow:clip;background:linear-gradient(135deg,#edf5ff,#f8f5ff)}
+[data-theme=dark] .android-section{background:linear-gradient(135deg,#101a30,#19172e)}
+.android-layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:50px}
+.android-copy h2{font-size:clamp(34px,4.2vw,56px)}
+.android-copy>p:not(.eyebrow):not(.android-hint):not(.note){max-width:620px;margin-top:18px;color:var(--muted);font-size:clamp(16px,1.35vw,18px);line-height:1.55}
+.android-benefits{list-style:none;padding:0;display:grid;gap:10px;margin:22px 0 24px}
+.android-benefits li{display:flex;align-items:flex-start;gap:10px;color:var(--muted);font-size:15px;line-height:1.45}
+.android-benefits svg{flex:none;width:19px;height:19px;margin-top:2px;fill:none;stroke:var(--blue);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.android-choice{display:grid;gap:11px;max-width:610px}
+.android-download{display:flex;align-items:center;gap:14px;min-height:74px;padding:13px 16px;border:1px solid var(--line);border-radius:20px;background:var(--page);color:var(--ink);transition:transform .22s,border-color .22s,box-shadow .22s}
+.android-download:hover{transform:translateY(-2px);border-color:var(--blue);box-shadow:0 16px 28px -20px #17316b55}
+.android-dl-icon{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:14px;background:var(--soft);color:var(--blue)}
+.android-dl-icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.android-dl-copy{display:grid;gap:2px;min-width:0}
+.android-dl-copy strong{font-size:17px;letter-spacing:-.03em;line-height:1.2}
+.android-dl-copy span{font-size:13px;line-height:1.35;color:var(--muted)}
+.android-dl-arrow{flex:none;width:20px;height:20px;margin-left:auto;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;color:var(--muted);transition:transform .2s}
+.android-download:hover .android-dl-arrow{transform:translateX(3px);color:var(--blue)}
+.android-download--primary{border-color:transparent;background:linear-gradient(135deg,#0b60e6,#3e7cf3);color:white;box-shadow:0 16px 30px -20px #0a4bb5c9}
+.android-download--primary:hover{border-color:transparent;box-shadow:0 20px 34px -18px #0a4bb5c9}
+.android-download--primary .android-dl-icon{background:#ffffff26;color:white}
+.android-download--primary .android-dl-copy span{color:#ffffffd9}
+.android-download--primary .android-dl-arrow{color:#ffffffd9}
+.android-download--primary:hover .android-dl-arrow{color:white}
+.android-hint{max-width:610px;margin-top:16px;font-size:14px;color:var(--muted)}
+.android-copy .note{max-width:610px;margin-top:14px}
+.note a{color:var(--blue);font-weight:600}
+.android-shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));justify-self:end;gap:15px;width:100%;max-width:560px}
+.android-shot{margin:0;padding:8px;border:1px solid var(--line);border-radius:22px;background:var(--page);box-shadow:0 22px 45px -30px #0d2e5f88}
+.android-shot img{width:100%;border-radius:17px}
+.android-shot figcaption{display:grid;gap:3px;padding:12px 6px 4px}
+.android-shot figcaption strong{font-size:15px;letter-spacing:-.02em;line-height:1.2}
+.android-shot figcaption span{font-size:12px;line-height:1.4;color:var(--muted)}
+[data-theme=dark] .android-download{background:#131c30;border-color:#34415e}
+[data-theme=dark] .android-download--primary{border-color:transparent;background:linear-gradient(135deg,#1760dc,#3c6fdb)}
+[data-theme=dark] .android-shot{background:#151f35;border-color:#33405e}
+@media(max-width:1000px){.android-layout{grid-template-columns:1fr;gap:38px}.android-shots{justify-self:center}}
+@media(max-width:620px){.android-shots{gap:11px}.android-download{min-height:70px;padding:12px}.android-dl-copy strong{font-size:16px}}
