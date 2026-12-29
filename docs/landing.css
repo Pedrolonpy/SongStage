@@ -233,3 +233,17 @@ html:has(.shots[open]){overflow:hidden}
 @media(min-width:901px){.update-detail{display:none}}
 main{overflow-x:clip}
 @media(max-width:620px){.actions .button{padding-inline:12px}}
+
+.release-link{display:block;width:fit-content;margin:28px auto 0;color:var(--blue);font-weight:650}
+.release-link:hover{text-decoration:underline}
+.release{max-width:880px;padding-top:70px}
+.release summary{align-items:center;justify-content:flex-start;font-size:clamp(16px,2vw,19px)}
+.release summary:after{margin-left:auto}
+.release ul{padding:0 24px 0 118px;color:var(--muted)}
+.release li{margin-top:12px}
+.release li::marker{color:var(--blue)}
+.kind{color:var(--blue);background:color-mix(in srgb,currentColor 10%,transparent);border-radius:99px;min-width:84px;text-align:center;padding:5px 9px;font-size:13px}
+.k0{color:#047059}.k2{color:#8140ad}
+[data-theme=dark] .k0{color:#66e2ba}[data-theme=dark] .k2{color:#dab0ff}
+@media(max-width:600px){.release summary{gap:9px}.release ul{padding:0 0 0 20px}.kind{min-width:68px;font-size:11px;padding:5px}}
+@media(prefers-reduced-motion:no-preference){.release details[open] ul{animation:rise .26s ease-out both}}

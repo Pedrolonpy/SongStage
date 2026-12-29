@@ -29,8 +29,23 @@ const root = document.documentElement
 let manualTheme = false
 try { manualTheme = ['dark','light'].includes(localStorage.getItem('songstage.theme')) } catch {}
 
+// Only use genuine paired captures. ProStage has a fixed dark background.
+const previews = [
+  ['.hero-shot a', 'avance-inicio', 'avance-inicio-claro'],
+  ['#shot-biblioteca', 'avance-biblioteca-oscuro', 'avance-biblioteca'],
+  ['#shot-afinador', 'avance-afinador', 'avance-afinador-claro']
+]
+function updatePreview(dark) {
+  for (const [selector, darkFile, lightFile] of previews) {
+    const link = document.querySelector(selector)
+    const src = (english ? '../' : '') + 'assets/' + (dark ? lightFile : darkFile) + '.png'
+    link.href = src
+    link.querySelector('img').src = src
+  }
+}
 function applyTheme(dark) {
   root.dataset.theme = dark ? 'dark' : 'light'
+  updatePreview(dark)
   themeButton.setAttribute('aria-pressed', String(dark))
   themeButton.title = dark ? localize('Cambiar a modo claro','Switch to light mode') : localize('Cambiar a modo oscuro','Switch to dark mode')
   document.querySelector('meta[name="theme-color"]').content = getComputedStyle(root).getPropertyValue('--page').trim()
@@ -186,16 +201,6 @@ if ('IntersectionObserver' in window) {
 }
 document.documentElement.classList.add('interactive')
 
-// The preview follows the site theme independently of the operating system.
-const preview = document.querySelector('.hero-shot a')
-function updatePreview() {
-  const suffix = root.dataset.theme === 'light' ? '-claro' : ''
-  const src = (english ? '../' : '') + 'assets/avance-inicio' + suffix + '.png'
-  preview.href = src
-  preview.querySelector('img').src = src
-}
-updatePreview()
-new MutationObserver(updatePreview).observe(root, { attributes:true, attributeFilter:['data-theme'] })
 const choices = document.querySelectorAll('.update-buttons button')
 const detail = document.createElement('p')
 detail.className = 'update-detail'
