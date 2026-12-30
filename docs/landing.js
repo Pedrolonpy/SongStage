@@ -239,3 +239,22 @@ if (changeGroups.length) {
   }
   changeGroups[0].before(filters)
 }
+
+// Track the reading position, including the last section on tall displays.
+const articles = Array.from(document.querySelectorAll('.nav-link'), link => ({
+  link, section: document.getElementById(link.hash.slice(1))
+})).filter(item => item.section)
+let currentArticle
+function markArticle() {
+  const bottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2
+  const line = Math.max(100, window.innerHeight * .25)
+  const current = bottom ? articles.at(-1) : articles.filter(item => item.section.getBoundingClientRect().top <= line).pop()
+  if (current === currentArticle) return
+  currentArticle?.link.removeAttribute('aria-current')
+  current?.link.setAttribute('aria-current', 'location')
+  currentArticle = current
+}
+window.addEventListener('scroll', markArticle, { passive:true })
+window.addEventListener('resize', markArticle)
+window.addEventListener('load', markArticle)
+markArticle()
