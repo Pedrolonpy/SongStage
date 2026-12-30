@@ -312,3 +312,22 @@ main{overflow-x:clip}
 [data-theme=dark] .android-shot{background:#151f35;border-color:#33405e}
 @media(max-width:1000px){.android-layout{grid-template-columns:1fr;gap:38px}.android-shots{justify-self:center}}
 @media(max-width:620px){.android-shots{gap:11px}.android-download{min-height:70px;padding:12px}.android-dl-copy strong{font-size:16px}}
+
+.footer-links{flex-wrap:wrap;justify-content:center;gap:14px 24px}
+.community-link{display:flex;align-items:center;gap:16px;margin:18px auto 0;padding:20px 26px;border:1px solid var(--line);border-radius:22px;background:var(--soft);text-align:left;color:var(--ink)}
+.community-link svg{flex:none;color:var(--blue)}
+.community-link strong,.community-link small{display:block}
+.community-link strong{font-size:18px;letter-spacing:-.02em}
+.community-link small{color:var(--muted);font-size:15px;margin-top:2px}
+.community-link svg:last-child{margin-left:auto}
+.community-link:is(:hover,:focus-visible){border-color:var(--blue)}
+@media(prefers-reduced-motion:no-preference){
+.community-link,.community-link svg:last-child{transition:transform .2s,border-color .2s}
+.community-link:hover svg:last-child{transform:translate(2px,-2px)}
+}
+@media(max-width:600px){
+.community-link{gap:12px;padding:16px}
+.community-link strong{font-size:16px;line-height:1.35}
+.community-link small{font-size:14px}
+.footer-inner{text-align:center}
+}

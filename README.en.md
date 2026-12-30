@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/Pedrolonpy/SongStage/releases"><img src="https://img.shields.io/github/downloads/Pedrolonpy/SongStage/total?label=Downloads&amp;color=0969da&amp;style=flat" alt="Total downloads across all releases"></a>
+  <a href="https://t.me/+J-uqcsNIZ1UzYTQx"><img src="https://img.shields.io/badge/Telegram-Join_group-1479B8?logo=telegram&amp;logoColor=white" alt="Join the SongStage group on Telegram"></a>
 </p>
 
 <p align="center">
