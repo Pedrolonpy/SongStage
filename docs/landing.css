@@ -366,3 +366,55 @@ main{overflow-x:clip}
 @media(max-width:1199px){
   .header-inner .nav{max-height:calc(100vh - 76px);max-height:calc(100dvh - 76px);overflow-y:auto;overscroll-behavior:contain}
 }
+
+/* SongStage 2.2.0 */
+.brand img{width:119px;height:auto}
+@media(min-width:1200px) and (max-width:1460px){
+.header-inner .nav{gap:clamp(7px,calc(5vw - 53px),19px);font-size:13px}
+.header-inner .nav-telegram{padding-inline:10px}
+}
+@media(max-width:600px){.header-inner .brand img{width:94px}}
+@media(max-width:390px){.header-inner .brand img{width:76px}.header-inner .languages{margin-left:3px}}
+.rust220{--ember:#b34610;--peach:#ffebda;background:var(--soft);padding:clamp(48px,6vw,88px) 0;color:var(--ink)}
+[data-theme=dark] .rust220{--ember:#ff9b63;--peach:#3a2b2b}
+.rs-grid{display:grid;grid-template-columns: .84fr 1.16fr;gap:6%;align-items:start}
+.rs-label{display:inline-block;padding:6px 14px;border-radius:20px;background:var(--peach);color:var(--ember);font-size:14px;font-weight:750}
+.rs-intro h2{margin:19px 0;font-size:clamp(38px,4.2vw,59px);line-height:1.02;letter-spacing:-.055em;text-wrap:balance}
+.rs-intro em{color:var(--ember);font-style:normal}
+.rs-intro p{font-size:18px;color:var(--muted);line-height:1.55}
+.rs-scene{display:flex;align-items:center;margin:20px 0;gap:4%}
+.rs-scene img{width:48%;height:auto;max-width:230px;filter:drop-shadow(0 10px 14px #de59181a)}
+.rs-scene strong{font-size:clamp(52px,6vw,83px);letter-spacing:-.07em;line-height:1.1;display:block}
+.rs-scene span{font-size:15px;font-weight:650}
+.rust220 small{color:var(--muted);font-size:14px}
+.rs-panel{padding:clamp(16px,2.4vw,32px);border:1px solid var(--line);background:var(--page);border-radius:26px;box-shadow:0 12px 44px #0e264407}
+.rs-panel header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.rs-panel h3{font-size:22px;letter-spacing:-.04em;margin:0}
+.rs-panel details{padding:0}
+.rs-panel summary,.rs-panel li{display:grid;grid-template-columns:minmax(0,1fr) 22% 46px 13px;gap:12px;align-items:center;padding:16px 0;text-align:left;font-size:16px;font-weight:700;line-height:1.3}
+.rs-panel summary:hover{color:var(--blue)}
+.rs-panel summary::-webkit-details-marker{display:none}
+.rs-panel summary:after,.rs-panel details[open] summary:after{content:"";width:7px;height:7px;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}
+.rs-panel details[open] summary:after{transform:rotate(225deg)}
+.rs-panel ul{padding:0;margin:0 0 12px;list-style:none}
+.rs-panel li{color:var(--muted);font-size:14px;font-weight:500;padding:8px 0 8px}
+.rs-panel b{text-align:right;font-size:14px;font-variant-numeric:tabular-nums}
+.rs-track{height:6px;border-radius:9px;background:var(--line);overflow:hidden}
+.rs-track i{display:block;height:100%;background:var(--blue);border-radius:inherit}
+.rs-panel li .rs-track{height:4px}
+.rs-panel li i{background:var(--ember)}
+.rs-panel .rs-method{border:none}
+.rs-method summary{grid-template-columns:1fr 13px;color:var(--blue);font-size:14px;padding-bottom:0}
+.rs-method p{padding:12px 0 0;color:var(--muted);font-size:14px}
+@media(prefers-reduced-motion:no-preference){
+.rs-panel .rs-track i{transform-origin:left;animation:rs-fill .56s ease-out both}
+@keyframes rs-fill{from{transform:scaleX(0)}}
+}
+@media(max-width:900px){.rs-grid{grid-template-columns:1fr;gap:28px;max-width:640px}.rs-scene{justify-content:center}.rs-scene img{max-width:175px}.rs-intro p{font-size:16px}}
+@media(max-width:540px){.rs-panel summary,.rs-panel li{grid-template-columns:1fr 15% 39px 10px;gap:7px;font-size:14px}.rs-panel li{padding-left:0;font-size:13px}.rs-panel h3{font-size:18px}.rs-panel header small{font-size:12px}.rs-panel .rs-method summary{grid-template-columns:1fr 10px}.rs-panel b{font-size:13px}.rs-scene span{font-size:13px}}
+@media(max-width:365px){
+.header-inner .brand{width:34px;height:34px;background:url('assets/ss220-icon.svg') center/contain no-repeat}
+[data-theme=dark] .header-inner .brand{background-image:url('assets/ss220-inverse.svg')}
+.header-inner .brand img{display:none}
+.header-inner .theme-toggle:not([hidden]){margin-inline:4px}
+}

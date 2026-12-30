@@ -26,7 +26,7 @@
   <meta property="og:locale" content="es_PY">
   <meta property="og:locale:alternate" content="en_US">
   <link rel="canonical" href="https://pedrolonpy.github.io/SongStage/">
-  <link rel="icon" href="assets/logo-navy.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/ss220-icon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SongStage">
   <meta property="og:url" content="https://pedrolonpy.github.io/SongStage/">
@@ -111,8 +111,8 @@
   }
   </script>
   <link rel="preload" href="assets/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="landing.css?v=nav-order">
-  <script defer src="landing.js?v=nav-order"></script>
+  <link rel="stylesheet" href="landing.css?v=rust220a">
+  <script defer src="landing.js?v=rust220a"></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -120,9 +120,8 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="./" aria-label="SongStage, inicio">
-        <img class="logo-light" src="assets/logo-navy.svg" alt="" width="38" height="38">
-        <img class="logo-dark" src="assets/logo.svg" alt="" width="38" height="38">
-        <span>Song<b class="stage-name">Stage</b></span>
+        <img class="logo-light" src="assets/ss220-navy.svg" alt="" width="119" height="40">
+        <img class="logo-dark" src="assets/ss220-white.svg" alt="" width="119" height="40">
       </a>
       <a class="nav-telegram" href="https://t.me/+J-uqcsNIZ1UzYTQx" target="_blank" rel="noopener noreferrer" aria-label="Únete al grupo de SongStage en Telegram" title="Únete al grupo de SongStage en Telegram">
         <svg aria-hidden="true" width="20" height="20" viewBox="3 3 18 18" fill="currentColor"><path d="M5.1 11.5 18 6.4c.7-.25 1.1.1.95.96l-2.1 10.05c-.14.72-.57.94-1.2.5l-4.2-3.1c-.44-.31-.47-.57-.04-.98l5-4.58c.23-.23.04-.38-.26-.19l-6.65 4.2c-.46.3-.81.31-1.31.16l-3.05-.95c-.65-.2-.64-.68-.04-.97Z"/></svg>
@@ -138,6 +137,7 @@
       </button>
       <button type="button" class="menu" aria-controls="nav" aria-expanded="false">Menú</button>
       <nav id="nav" class="nav" aria-label="Navegación principal">
+        <a class="nav-link" href="#rust">Rust</a>
         <a class="nav-link" href="#novedades">Novedades</a>
         <a class="nav-link" href="#cambios">Cambios</a>
         <a class="nav-link" href="#android">Android</a>
@@ -158,7 +158,7 @@
   <main id="contenido">
     <section class="hero wrap" aria-labelledby="titulo-principal">
       <div class="hero-copy">
-        <a class="coming" href="#novedades">Disponible · SongStage 2.1.1 <span aria-hidden="true">↓</span></a>
+        <a class="coming" href="#rust">En desarrollo · SongStage 2.2.0 en Rust <span aria-hidden="true">↓</span></a>
         <h1 id="titulo-principal">Tu <span class="cycle"><span id="word">repertorio</span></span><br>listo para el <span class="draw">domingo<svg aria-hidden="true" viewBox="0 0 300 22" preserveAspectRatio="none"><path pathLength="1" d="M5 17 Q115 -3 294 10 Q237 10 172 18"/></svg></span></h1>
         <p>Organiza tus canciones, cambia la tonalidad y prepara la guía de culto con SongStage, la app gratuita para Windows y Android.</p>
         <div class="actions">
@@ -243,6 +243,32 @@
       </div>
       <a target="_blank" rel="noopener" aria-label="Ver captura en tamaño original"><img alt=""></a>
     </dialog>
+    <section class="rust220" id="rust" aria-labelledby="rust-title">
+      <div class="wrap rs-grid">
+        <div class="rs-intro">
+          <div class="rs-label">Windows · 2.2.0</div>
+          <h2 id="rust-title">SongStage da el salto a <em>Rust</em></h2>
+          <p>Estamos reconstruyendo la interfaz de escritorio con Rust y GPUI. En la versión 2.2.0 podrás traer tus canciones, anotaciones e himnarios de la versión anterior.</p>
+          <div class="rs-scene"><img src="assets/songy-rust.svg" width="220" height="200" loading="lazy" alt="Songy disfrazado de cangrejo">
+            <div><strong>95%</strong><span>Migración estimada</span></div>
+          </div>
+          <small>La versión 2.2.0 sigue en pruebas. La descarga actual es la 2.1.1.</small>
+        </div>
+        <div class="rs-panel">
+          <header><h3>Avance por módulo</h3><small>25 módulos</small></header>
+          <details open><summary><span>Biblioteca y edición</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></summary><ul><li><span>Canciones y carpetas</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Papelera y recuperación</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Editor y borradores</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Acordes y transposición</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Repeticiones y estructura</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li></ul></details>
+          <details><summary><span>Ensayo y escenario</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></summary><ul><li><span>Lector y presentación</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></li><li><span>Metrónomo</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></li><li><span>Afinador y micrófono</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></li><li><span>Adjuntos y reproducción</span><span class="rs-track" aria-hidden="true"><i style="width:80%"></i></span><b>80%</b></li><li><span>Anotaciones</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li></ul></details>
+          <details><summary><span>Organización del culto</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></summary><ul><li><span>Eventos</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Guías y repertorios</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Himnarios</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Exportación a PDF</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Estadísticas</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li></ul></details>
+          <details><summary><span>Tu espacio</span><span class="rs-track" aria-hidden="true"><i style="width:94%"></i></span><b>94%</b></summary><ul><li><span>Inicio y tutoriales</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Apariencia y tipografía</span><span class="rs-track" aria-hidden="true"><i style="width:80%"></i></span><b>80%</b></li><li><span>Perfil y equipo</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Avisos y recordatorios</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></li><li><span>Copias de seguridad</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li></ul></details>
+          <details><summary><span>Datos e instalación</span><span class="rs-track" aria-hidden="true"><i style="width:92%"></i></span><b>92%</b></summary><ul><li><span>Biblioteca SQLite</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Migración de datos anteriores</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></li><li><span>Sincronización local</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></li><li><span>Actualizaciones automáticas</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></li><li><span>Instalador de Windows</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></li></ul></details>
+          <details class="rs-method"><summary>Cómo calculamos el avance</summary>
+            <p>Cada módulo pesa lo mismo. Asignamos 100% a las funciones principales cubiertas por pruebas, 90% a las implementadas que queremos comprobar en equipos reales y 80% cuando hay diferencias conocidas. Redondeamos el promedio.</p>
+            <p>Por ejemplo, los videos se abren fuera de la aplicación y algunas fuentes deben estar instaladas en Windows. Las 205 pruebas automáticas de esta revisión pasaron.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <section class="section wrap upcoming" id="novedades" aria-labelledby="upcoming-title">
       <div class="section-head">
         <p class="eyebrow">SongStage 2.1.1 · Disponible ahora</p>
@@ -628,8 +654,8 @@
     <section class="section download-section" id="descargar" aria-labelledby="titulo-descargar">
       <div class="wrap">
         <div class="download-card">
-          <img class="download-logo logo-light" src="assets/logo-navy.svg" width="60" height="60" alt="">
-          <img class="download-logo logo-dark" src="assets/logo.svg" width="60" height="60" alt="">
+          <img class="download-logo logo-light" src="assets/ss220-icon.svg" width="60" height="60" alt="">
+          <img class="download-logo logo-dark" src="assets/ss220-inverse.svg" width="60" height="60" alt="">
           <p class="eyebrow">Windows 10/11 x64 · Android 7.0+</p>
           <h2 id="titulo-descargar">Lleva tu cancionero a SongStage</h2>
           <p>Descarga SongStage para Windows o Android desde GitHub Releases. Es gratis y tus datos se quedan en tu dispositivo.</p>
@@ -654,9 +680,8 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <a class="brand" href="./" aria-label="SongStage, inicio">
-        <img class="logo-light" src="assets/logo-navy.svg" alt="" width="38" height="38">
-        <img class="logo-dark" src="assets/logo.svg" alt="" width="38" height="38">
-        <span>Song<b class="stage-name">Stage</b></span>
+        <img class="logo-light" src="assets/ss220-navy.svg" alt="" width="119" height="40">
+        <img class="logo-dark" src="assets/ss220-white.svg" alt="" width="119" height="40">
       </a>
       <p>Hecho para iglesias y equipos de alabanza.</p>
       <div class="footer-links">
