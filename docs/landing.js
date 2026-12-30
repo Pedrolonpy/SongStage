@@ -215,3 +215,27 @@ function selectPreview(selected) {
 }
 choices.forEach(choice => choice.addEventListener('click', () => selectPreview(choice)))
 selectPreview(choices[0])
+
+// Keep every category readable even if scripting is disabled.
+const changeGroups = Array.from(document.querySelectorAll('.change-group'))
+if (changeGroups.length) {
+  const filters = document.createElement('div')
+  filters.className = 'change-filters'
+  filters.setAttribute('role', 'group')
+  filters.setAttribute('aria-label', localize('Filtrar cambios', 'Filter changes'))
+  for (const group of [null, ...changeGroups]) {
+    const button = document.createElement('button')
+    button.type = 'button'
+    button.textContent = group ? group.querySelector('h3 span').textContent : localize('Todos', 'All')
+    const count = document.createElement('small')
+    count.textContent = (group || document.querySelector('#cambios')).querySelectorAll('details').length
+    button.append(count)
+    button.setAttribute('aria-pressed', String(!group))
+    button.onclick = () => {
+      for (const item of filters.children) item.setAttribute('aria-pressed', String(item === button))
+      for (const section of changeGroups) section.hidden = Boolean(group && section !== group)
+    }
+    filters.append(button)
+  }
+  changeGroups[0].before(filters)
+}
