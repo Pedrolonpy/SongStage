@@ -5,9 +5,13 @@
 <a href="https://pedrolonpy.github.io/SongStage/"><img src=".github/songstage-banner.png" width="100%" alt="SongStage — Tu repertorio listo para el domingo. Totalmente gratis para Windows."></a>
 
 <p align="center">
+  <a href="https://pedrolonpy.github.io/SongStage/#rust"><img src="https://img.shields.io/badge/Rust-2.2.0-b94718?logo=rust&amp;logoColor=white" alt="Rust 2.2.0"></a>
+  <a href="https://github.com/Pedrolonpy/SongStage/stargazers"><img src="https://img.shields.io/github/stars/Pedrolonpy/SongStage?style=flat&amp;color=7955ce&amp;label=Estrellas" alt="Estrellas en GitHub"></a>
   <a href="https://github.com/Pedrolonpy/SongStage/releases"><img src="https://img.shields.io/github/downloads/Pedrolonpy/SongStage/total?label=Descargas&amp;color=0969da&amp;style=flat" alt="Descargas acumuladas de todas las versiones"></a>
   <a href="https://t.me/+J-uqcsNIZ1UzYTQx"><img src="https://img.shields.io/badge/Telegram-Unirme_al_grupo-1479B8?logo=telegram&amp;logoColor=white" alt="Únete al grupo de SongStage en Telegram"></a>
 </p>
+
+**En desarrollo · 2.2.0** — Estamos migrando SongStage a Rust y preparando una IPA para iPhone. [Avance por plataforma y rendimiento en Windows](https://pedrolonpy.github.io/SongStage/#rust).
 
 <p align="center">
   <a href="https://github.com/Pedrolonpy/SongStage/releases/latest"><strong>Descargar para Windows</strong></a> ·

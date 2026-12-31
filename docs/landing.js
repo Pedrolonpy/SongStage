@@ -67,8 +67,20 @@ function toggleMenu(open) {
   menu.textContent = open ? localize('Cerrar','Close') : localize('Menú','Menu')
 }
 menu.onclick = () => toggleMenu(menu.getAttribute('aria-expanded') !== 'true')
-document.querySelector('.nav').onclick = () => toggleMenu(false)
+const explore = document.querySelector('.nav-more')
+document.addEventListener('click', event => {
+  if (!explore.contains(event.target) || event.target.closest('a')) explore.open = false
+  if (!event.target.closest('.site-header') || event.target.closest('.nav a')) toggleMenu(false)
+})
+document.addEventListener('focusin', event => {
+  if (!explore.contains(event.target)) explore.open = false
+})
 document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && explore.open) {
+    explore.open = false
+    explore.querySelector('summary').focus()
+    return
+  }
   if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
     toggleMenu(false)
     menu.focus()
@@ -258,3 +270,14 @@ window.addEventListener('scroll', markArticle, { passive:true })
 window.addEventListener('resize', markArticle)
 window.addEventListener('load', markArticle)
 markArticle()
+async function showStars() {
+  try {
+    const res = await fetch('https://api.github.com/repos/Pedrolonpy/SongStage', {referrerPolicy:'no-referrer'})
+    if (!res.ok) return
+    const { stargazers_count: n } = await res.json()
+    if (!Number.isSafeInteger(n) || n < 0) return
+    const unit = n === 1 ? localize('estrella','star') : localize('estrellas','stars')
+    document.querySelector('.stars span').textContent = n.toLocaleString(document.documentElement.lang) + ' ' + unit
+  } catch { /* Keep the link to GitHub. */ }
+}
+showStars()

@@ -418,3 +418,68 @@ main{overflow-x:clip}
 .header-inner .brand img{display:none}
 .header-inner .theme-toggle:not([hidden]){margin-inline:4px}
 }
+
+/* Navigation and release indicators */
+.header-inner .nav{font-size:15px;gap:24px}
+.nav-more{position:relative;border:0}
+.nav-more summary,.bars summary{list-style:none;cursor:pointer;font-weight:650}
+.nav-more summary::after,.bars summary::after{content:"";display:inline-block;width:6px;height:6px;margin:0 3px 3px 9px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:rotate(45deg)}
+.nav-more[open] summary::after,.bars details[open] summary::after{transform:rotate(225deg);margin-bottom:0}
+.nav-more div{position:absolute;top:calc(100% + 16px);left:-16px;background:var(--page);border:1px solid var(--line);border-radius:18px;padding:8px;width:215px;box-shadow:0 12px 42px #07143922}
+.nav-more a{display:block;padding:9px 12px;border-radius:10px}
+.nav-more a:hover{background:var(--soft);transform:none}
+.nav-more:has([aria-current]) summary,.nav-more summary:hover,.bars summary{color:var(--blue)}
+.nav>a:last-child{background:#105edd;color:white;padding:10px 20px;border-radius:28px;font-weight:700;text-decoration:none}
+.header-inner .nav-telegram{background:var(--soft);color:var(--blue);border:1px solid var(--line)}
+.git-line,.git-line a{display:flex;align-items:center;justify-content:center;gap:7px}
+.git-line{margin:17px auto 0;font-size:13px;font-weight:650;flex-wrap:wrap;gap:10px 18px}
+.git-line a{color:var(--muted)}
+.git-line a:hover{color:var(--blue)}
+.git-line svg{width:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round}
+.git-line .rust-mark{background:#ffebda;color:#953600;border-radius:7px;padding:3px 9px}
+[data-theme=dark] .git-line .rust-mark{background:#3a2b2b;color:#ffb084}
+.rs-scene{gap:16px}
+.rs-scene img{width:33%}
+.rs-scene strong{font-size:23px;letter-spacing:-.035em;margin-bottom:8px}
+.rs-scene span{font-weight:500;color:var(--muted)}
+.platform{display:grid;align-items:center;grid-template-columns:1fr 1.1fr 62px;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.platform strong{display:block;font-size:19px;letter-spacing:-.035em}
+.platform b{font-size:24px;color:var(--blue);letter-spacing:-.04em}
+.platform small{display:block;font-size:13px}
+.platform .rs-track{display:block;height:9px;margin:7px 0}
+.rs-panel table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
+.rs-panel td,.rs-panel th{padding:7px 2px;text-align:center;border-bottom:1px solid var(--line)}
+.rs-panel th:first-child{text-align:left;font-weight:550}
+.rs-panel td span{color:var(--blue);font-weight:800}
+.bench{display:grid;grid-template-columns:.84fr 1.16fr;gap:6%;background:var(--page);margin-top:36px;padding:clamp(22px,3vw,44px);border:1px solid var(--line);border-radius:26px;align-items:center}
+.bench small{font-weight:750;letter-spacing:.09em}
+.bench h3{font-size:clamp(22px,2.3vw,34px);line-height:1.1;letter-spacing:-.045em;margin:9px 0}
+.bench strong{font-size:clamp(42px,4vw,60px);letter-spacing:-.06em;line-height:1.1;color:var(--ember)}
+.bars>div{display:flex;justify-content:space-between;gap:6px;font-size:15px}
+.bars>span{display:block;border-radius:20px;background:var(--soft);margin:9px 0 21px;overflow:hidden}
+.bars i{display:block;height:14px;background:#8492aa;border-radius:20px}
+.bars span:nth-of-type(2) i{background:var(--ember)}
+.bars details{border:0;font-size:14px}
+.bars p{margin-top:10px}
+@media(max-width:1199px){
+.header-inner .nav{gap:0}
+.nav-more summary{padding:10px}
+.nav-more div{position:static;box-shadow:none;width:100%;background:var(--soft);display:grid;grid-template-columns:1fr 1fr}
+.nav>a:last-child{align-self:flex-start}
+}
+@media(max-width:900px){.bench{grid-template-columns:1fr;gap:26px;max-width:640px}}
+@media(max-width:540px){
+.rs-panel table{font-size:11px}
+.rs-panel th{overflow-wrap:anywhere}
+.platform{grid-template-columns:1.1fr 1fr 46px;gap:7px}
+.platform b{font-size:18px}
+.platform small{font-size:11px}
+.rs-scene strong{font-size:20px}
+.git-line{font-size:12px;gap:9px}
+.header-inner .brand{max-width:78px}
+}
+.nav-more,.bars details{padding:0}
+.nav-more summary,.bars summary{display:block;font-size:inherit}
+.nav-more[open] summary::after,.bars details[open] summary::after{content:""}
+.bars details p{padding:0}
+.rs-panel .rs-method summary::after{content:""}

@@ -137,8 +137,8 @@
 }
   </script>
   <link rel="preload" href="../assets/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../landing.css?v=rust220a">
-  <script defer src="../landing.js?v=rust220a"></script>
+  <link rel="stylesheet" href="../landing.css?v=rust220c">
+  <script defer src="../landing.js?v=rust220c"></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Skip to content</a>
@@ -163,21 +163,7 @@
       </button>
       <button type="button" class="menu" aria-controls="nav" aria-expanded="false">Menu</button>
       <nav id="nav" class="nav" aria-label="Main navigation">
-        <a class="nav-link" href="#rust">Rust</a>
-        <a class="nav-link" href="#novedades">What’s new</a>
-        <a class="nav-link" href="#cambios">Changes</a>
-        <a class="nav-link" href="#android">Android</a>
-        <a class="nav-link" href="#funciones">Features</a>
-        <a class="nav-link" href="#capturas">Screenshots</a>
-        <a class="nav-link" href="#modulos">Modules</a>
-        <a class="nav-link" href="#onstage">Comparison</a>
-        <a class="nav-link" href="#preguntas">FAQ</a>
-        <a class="nav-link" href="#descargar">Download</a>
-        <a class="nav-github" href="https://github.com/Pedrolonpy/SongStage/blob/main/README.en.md" aria-label="SongStage on GitHub">
-          GitHub
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
-        </a>
-      </nav>
+        <a class="nav-link" href="#rust">Rust 2.2</a><a class="nav-link" href="#novedades">What’s new</a><details class="nav-more"><summary>Explore</summary><div><a class="nav-link" href="#cambios">Changes</a><a class="nav-link" href="#android">Android</a><a class="nav-link" href="#funciones">Features</a><a class="nav-link" href="#capturas">Screenshots</a><a class="nav-link" href="#modulos">Modules</a><a class="nav-link" href="#onstage">Comparison</a><a class="nav-link" href="#preguntas">FAQ</a><a href="https://github.com/Pedrolonpy/SongStage">GitHub ↗</a></div></details><a class="nav-link" href="#descargar">Download</a></nav>
     </div>
   </header>
 
@@ -198,8 +184,7 @@
           <li>Windows and Android</li>
           <li>Completely free</li>
           <li>No accounts or subscriptions</li>
-          <li><a class="downloads" href="https://github.com/Pedrolonpy/SongStage/releases"><span>GitHub downloads</span></a></li>
-        </ul>
+          </ul><div class="git-line"><a class="rust-mark" href="#rust">Rust · 2.2.0</a><a class="downloads" href="https://github.com/Pedrolonpy/SongStage/releases"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span>Downloads</span></a><a class="stars" href="https://github.com/Pedrolonpy/SongStage/stargazers"><svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5 5 1 7-6-3.5-6 3.5 1-7-5-5 7-1Z"/></svg><span>Stars</span></a></div>
       </div>
       <div class="hero-visual">
         <svg class="waves" aria-hidden="true" viewBox="0 0 1440 760" preserveAspectRatio="none">
@@ -271,28 +256,47 @@
     </dialog>
     <section class="rust220" id="rust" aria-labelledby="rust-title">
       <div class="wrap rs-grid">
-        <div class="rs-intro">
-          <div class="rs-label">Windows · 2.2.0</div>
-          <h2 id="rust-title">SongStage is moving to <em>Rust</em></h2>
-          <p>We’re rebuilding the desktop interface with Rust and GPUI. Version 2.2.0 will let you bring over your songs, annotations and hymnals from the previous version.</p>
-          <div class="rs-scene"><img src="../assets/songy-rust.svg" width="220" height="200" loading="lazy" alt="Songy in a crab costume">
-            <div><strong>95%</strong><span>Estimated progress</span></div>
-          </div>
-          <small>Version 2.2.0 is still in testing. The current download is 2.1.1.</small>
-        </div>
-        <div class="rs-panel">
-          <header><h3>Progress by module</h3><small>25 modules</small></header>
-          <details open><summary><span>Library and editing</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></summary><ul><li><span>Songs and folders</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Trash and recovery</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Editor and drafts</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Chords and transposition</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Repeats and structure</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li></ul></details>
-          <details><summary><span>Rehearsal and stage</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></summary><ul><li><span>Reader and presentation</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></li><li><span>Metronome</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></li><li><span>Tuner and microphone</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></li><li><span>Attachments and playback</span><span class="rs-track" aria-hidden="true"><i style="width:80%"></i></span><b>80%</b></li><li><span>Annotations</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li></ul></details>
-          <details><summary><span>Service planning</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></summary><ul><li><span>Events</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Service guides and setlists</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Hymnals</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>PDF export</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Statistics</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li></ul></details>
-          <details><summary><span>Your workspace</span><span class="rs-track" aria-hidden="true"><i style="width:94%"></i></span><b>94%</b></summary><ul><li><span>Home and guided tours</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Appearance and typography</span><span class="rs-track" aria-hidden="true"><i style="width:80%"></i></span><b>80%</b></li><li><span>Profile and team</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Notifications and reminders</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></li><li><span>Backups</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li></ul></details>
-          <details><summary><span>Data and installation</span><span class="rs-track" aria-hidden="true"><i style="width:92%"></i></span><b>92%</b></summary><ul><li><span>SQLite library</span><span class="rs-track" aria-hidden="true"><i style="width:100%"></i></span><b>100%</b></li><li><span>Legacy data migration</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></li><li><span>Local sync</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></li><li><span>Automatic updates</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></li><li><span>Windows installer</span><span class="rs-track" aria-hidden="true"><i style="width:90%"></i></span><b>90%</b></li></ul></details>
-          <details class="rs-method"><summary>How we estimate progress</summary>
-            <p>Each module has equal weight. We assign 100% when tests cover the main workflow, 90% when we still want to check it on real devices and 80% for known differences. We round the average.</p>
-            <p>For example, videos open outside the app and some fonts must be installed on Windows. All 205 automated tests passed in this review.</p>
-          </details>
-        </div>
-      </div>
+        <div class="rs-intro"><div class="rs-label">2.2.0 · In development</div><h2 id="rust-title">SongStage grows with <em>Rust</em></h2><p>One core for your songs, with a native interface on each device. Windows is moving from WebView2 to GPUI. Android uses Jetpack Compose and iPhone uses SwiftUI.</p>
+        <div class="rs-scene"><img src="../assets/songy-rust.svg" alt="Songy" width="220" height="200" loading="lazy"><div><strong>Coming to iPhone</strong><span>We’re preparing an iOS IPA for version 2.2.0. An internal test build is already available.</span></div></div></div>
+
+        <div class="rs-panel"><header><h3>Feature coverage</h3></header><small>22 features reviewed. Release testing is still underway.</small>
+        <div class="platform"><div><strong>Windows</strong><small>Rust + GPUI</small></div><div><span class="rs-track"><i style="width:100%"></i></span><small>22 / 22 features</small></div><b>100%</b></div>
+        <div class="platform"><div><strong>Android</strong><small>Rust + Compose</small></div><div><span class="rs-track"><i style="width:91%"></i></span><small>20 / 22 features</small></div><b>91%</b></div>
+        <div class="platform"><div><strong>iPhone</strong><small>Rust + SwiftUI</small></div><div><span class="rs-track"><i style="width:64%"></i></span><small>14 / 22 features</small></div><b>64%</b></div>
+        <details class="rs-method"><summary>Compare all 22 features</summary><p>Each feature with an implementation and interface counts once. This measures coverage, not release readiness. A dash means pending or unverified.</p>
+        <table><thead>
+        <tr><th>Feature</th><th>Windows</th><th>Android</th><th>iPhone</th></tr></thead><tbody>
+        <tr><th scope="row">Library</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td></tr>
+        <tr><th scope="row">Folders</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td></tr>
+        <tr><th scope="row">Import</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td></tr>
+        <tr><th scope="row">Editor</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td></tr>
+        <tr><th scope="row">Reader</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td></tr>
+        <tr><th scope="row">Transposition</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td></tr>
+        <tr><th scope="row">Chord diagrams</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td></tr>
+        <tr><th scope="row">Metronome</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td></tr>
+        <tr><th scope="row">Tuner</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td></tr>
+        <tr><th scope="row">Attachments</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td></tr>
+        <tr><th scope="row">Annotations</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td></tr>
+        <tr><th scope="row">PDF export</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td></tr>
+        <tr><th scope="row">Backups</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td></tr>
+        <tr><th scope="row">Local sync</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td></tr>
+        <tr><th scope="row">Service plans</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td>—</td></tr>
+        <tr><th scope="row">Events</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td>—</td></tr>
+        <tr><th scope="row">Statistics</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td>—</td></tr>
+        <tr><th scope="row">Hymnals</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td>—</td></tr>
+        <tr><th scope="row">Team</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td>—</td></tr>
+        <tr><th scope="row">Presentation mode</th><td><span aria-label="Implemented">✓</span></td><td><span aria-label="Implemented">✓</span></td><td>—</td></tr>
+        <tr><th scope="row">Session chat</th><td><span aria-label="Implemented">✓</span></td><td>—</td><td>—</td></tr>
+        <tr><th scope="row">Automatic updates</th><td><span aria-label="Implemented">✓</span></td><td>—</td><td>—</td></tr>
+        </tbody>
+        </table>
+        </details>
+        <details class="rs-method"><summary>What we’re testing</summary><p>Windows · All 324 checks passed in audit round 36, including 103 interface tests. We’re checking concurrent edits to plans and events, backups and pagination of longer service sheets.</p><p>Android · 131 core tests in build 9. Tuning with a real instrument and syncing between physical devices still need verification.</p><p>iOS · Reading, editing and backups have native screens. Service plans and events are still pending.</p>
+        </details></div></div>
+<div class="wrap bench"><div><small>WINDOWS · 2.1.1 → 2.2.0</small><h3>The window opens sooner</h3><strong>−82%</strong><p>Time to first visible window</p></div>
+        <div class="bars"><div>2.1.1 · WebView2<b>3.05 s</b></div><span><i style="width:100%"></i></span><div>2.2.0 · Rust + GPUI<b>0.54 s</b></div><span><i style="width:17.67%"></i></span>
+        <details><summary>Memory, CPU and test method</summary><p>Private memory dropped from 345 to 80 MiB. Idle CPU rose from 0.10% to 1.40%. We’re working to reduce it.</p><p>Medians of six launches per version on one PC, using isolated profiles and different window sizes. Version 2.1.1 used startup verification mode. CPU was sampled for five seconds after a four-second wait. This development test does not measure time to interaction or mobile performance.</p>
+        </details></div></div>
     </section>
 
     <section class="section wrap upcoming" id="novedades" aria-labelledby="upcoming-title">
