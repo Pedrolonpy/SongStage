@@ -486,3 +486,7 @@ main{overflow-x:clip}
 .platform.planned{grid-template-columns:1fr auto;padding:14px 0}
 .platform.planned span{font-size:13px;font-weight:700;line-height:1.5;background:var(--peach);color:var(--ember);padding:4px 12px;border-radius:20px}
 .rs-panel caption{caption-side:bottom;text-align:left;padding-top:12px;font-size:13px;color:var(--muted)}
+.bench-link{display:inline-block;margin-top:14px;color:var(--blue);font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.bench-link:hover{color:var(--ink)}
+.bars>div b{white-space:nowrap}
+#android-bench{margin-top:20px}

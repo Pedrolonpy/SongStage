@@ -137,7 +137,7 @@
 }
   </script>
   <link rel="preload" href="../assets/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../landing.css?v=rust220d">
+  <link rel="stylesheet" href="../landing.css?v=rust220e">
   <script defer src="../landing.js?v=rust220c"></script>
 </head>
 <body>
@@ -299,6 +299,26 @@
         <div class="bars"><div>2.1.1 · WebView2<b>3.05 s</b></div><span><i style="width:100%"></i></span><div>2.2.0 · Rust + GPUI<b>0.54 s</b></div><span><i style="width:17.67%"></i></span>
         <details><summary>Memory, CPU and test method</summary><p>Private memory dropped from 345 to 80 MiB. Idle CPU rose from 0.10% to 1.40%. We’re working to reduce it.</p><p>Medians of six launches per version on one PC, using isolated profiles and different window sizes. Version 2.1.1 used startup verification mode. CPU was sampled for five seconds after a four-second wait. This development test does not measure time to interaction or mobile performance.</p>
         </details></div></div>
+      <div class="wrap bench" id="android-bench">
+        <div>
+          <small>ANDROID · APK 2.1.1 → 2.2.0</small>
+          <h3>Startup in the emulator</h3>
+          <strong>−17%</strong>
+          <p>Cold start time</p>
+        </div>
+        <div class="bars">
+          <div>2.1.1 · Android WebView<b>1.74 s</b></div><span><i style="width:100.00%"></i></span>
+          <div>2.2.0 · Rust + Compose<b>1.46 s</b></div><span><i style="width:83.46%"></i></span>
+          <details>
+            <summary>Memory, APK sizes and method</summary>
+            <p>Main process memory (PSS) after five seconds · 97.1 → 92.2 MiB. Separate processes such as the WebView renderer are excluded.</p>
+            <p>Phone download sizes · 2.1.1 → 2.2.0<br>ARM64 · 12.29 → 18.76 MB<br>ARMv7 · 10.17 → 14.77 MB</p>
+            <p>Median of six cold starts per version on the same Android 16 x86_64 emulator. The app was stopped before each launch. We excluded one initial launch per version. Android TotalTime does not measure time to interaction or predict performance on ARM phones.</p>
+            <p>Both versions use Rust. The 2.2.0 test build replaces WebView with Jetpack Compose.</p>
+            <a class="bench-link" download href="../assets/android-startup.csv">Download all 12 measurements (CSV) ↓</a>
+          </details>
+        </div>
+      </div>
     </section>
 
     <section class="section wrap upcoming" id="novedades" aria-labelledby="upcoming-title">
@@ -439,6 +459,7 @@
           <p class="eyebrow">New · SongStage for Android</p>
           <h2 id="titulo-android">Your songbook goes with you</h2>
           <p>SongStage 2.1.1 is now available for Android. Take your songs, tuner, service guides and tutorials with you, with the same local library and no accounts.</p>
+          <a class="bench-link" href="#android-bench">Compare the 2.1.1 and 2.2.0 APKs ↑</a>
           <ul class="android-benefits">
             <li>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>

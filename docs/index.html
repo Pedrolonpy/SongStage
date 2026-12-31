@@ -111,7 +111,7 @@
   }
   </script>
   <link rel="preload" href="assets/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="landing.css?v=rust220d">
+  <link rel="stylesheet" href="landing.css?v=rust220e">
   <script defer src="landing.js?v=rust220c"></script>
 </head>
 <body>
@@ -273,6 +273,26 @@
         <div class="bars"><div>2.1.1 · WebView2<b>3,05 s</b></div><span><i style="width:100%"></i></span><div>2.2.0 · Rust + GPUI<b>0,54 s</b></div><span><i style="width:17.67%"></i></span>
         <details><summary>Memoria, CPU y método de prueba</summary><p>La memoria privada bajó de 345 a 80 MiB. La CPU en reposo subió de 0,10 % a 1,40 %. Seguimos trabajando en reducirla.</p><p>Medianas de seis arranques por versión en el mismo PC, con perfiles aislados y ventanas de distinto tamaño. La 2.1.1 usó el modo de verificación de inicio. Se midió la CPU durante cinco segundos tras esperar cuatro. Es una prueba de desarrollo, no mide el tiempo hasta poder interactuar ni el rendimiento móvil.</p>
         </details></div></div>
+      <div class="wrap bench" id="android-bench">
+        <div>
+          <small>ANDROID · APK 2.1.1 → 2.2.0</small>
+          <h3>Arranque en el emulador</h3>
+          <strong>−17%</strong>
+          <p>Tiempo de arranque en frío</p>
+        </div>
+        <div class="bars">
+          <div>2.1.1 · Android WebView<b>1,74 s</b></div><span><i style="width:100.00%"></i></span>
+          <div>2.2.0 · Rust + Compose<b>1,46 s</b></div><span><i style="width:83.46%"></i></span>
+          <details>
+            <summary>Memoria, tamaño de las APK y método</summary>
+            <p>Memoria del proceso principal (PSS) a los cinco segundos · 97,1 → 92,2 MiB. Se excluyen procesos auxiliares, como el renderizador de WebView.</p>
+            <p>Tamaño de descarga para teléfonos · 2.1.1 → 2.2.0<br>ARM64 · 12,29 → 18,76 MB<br>ARMv7 · 10,17 → 14,77 MB</p>
+            <p>Mediana de seis arranques en frío por versión en el mismo emulador x86_64 de Android 16, con la app detenida antes de cada inicio. Excluimos una apertura inicial por versión. Usamos TotalTime de Android. No mide cuándo se puede interactuar ni predice el rendimiento en teléfonos ARM.</p>
+            <p>Ambas versiones usan Rust. La 2.2.0 de prueba sustituye WebView por Jetpack Compose.</p>
+            <a class="bench-link" download href="assets/android-startup.csv">Descargar las 12 mediciones (CSV) ↓</a>
+          </details>
+        </div>
+      </div>
     </section>
 
     <section class="section wrap upcoming" id="novedades" aria-labelledby="upcoming-title">
@@ -413,6 +433,7 @@
           <p class="eyebrow">Nuevo · SongStage para Android</p>
           <h2 id="titulo-android">Tu cancionero también va contigo</h2>
           <p>SongStage 2.1.1 ya está disponible para Android. Lleva tus canciones, el afinador, las guías y los tutoriales en el teléfono, con la misma biblioteca local y sin cuentas.</p>
+          <a class="bench-link" href="#android-bench">Comparar las APK 2.1.1 y 2.2.0 ↑</a>
           <ul class="android-benefits">
             <li>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
