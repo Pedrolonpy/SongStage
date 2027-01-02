@@ -2,7 +2,7 @@
   <strong>Español</strong> · <a href="README.en.md">English</a>
 </p>
 
-<a href="https://pedrolonpy.github.io/SongStage/"><img src=".github/songstage-banner.png" width="100%" alt="SongStage — Tu repertorio listo para el domingo. Gratis para Windows, Android y iPhone."></a>
+<a href="https://pedrolonpy.github.io/SongStage/"><img src=".github/songstage-banner.png" width="100%" alt="SongStage — Tu repertorio listo para el domingo. Disponible gratis para Windows, Android, iPhone y iPad."></a>
 
 <p align="center">
   <a href="https://pedrolonpy.github.io/SongStage/#rust"><img src="https://img.shields.io/badge/Rust-2.2.0-b94718?logo=rust&amp;logoColor=white" alt="Rust 2.2.0"></a>
@@ -65,6 +65,12 @@ Para **iOS 17 o iPadOS 17 o superior**. SongStage no está en la App Store y el 
 Firma el IPA con un certificado de desarrollador y un perfil que incluya tu iPhone, instala la app firmada y confía en el perfil si te lo pide. El certificado de tu propia cuenta de Apple Developer es el más seguro. También hay servicios que los venden, pero no los recomendamos: Apple puede anularlos y la app dejaría de abrir.
 
 Para actualizar, firma la versión nueva con el mismo Apple ID y no borres la app. Antes de reinstalar, haz una copia en **Ajustes → Copias de seguridad**. SongStage nunca te pide tu Apple ID.
+
+## Hecho en Rust
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/lenguajes-dark.svg"><img src="docs/assets/lenguajes.svg" width="100%" alt="Lenguajes: Rust 70,3%, Kotlin 14,4%, Swift 14,4%, otros 0,9%"></picture>
+
+Las tres apps comparten un mismo núcleo en Rust: la biblioteca, la música y los PDF. Kotlin y Swift dibujan la interfaz en Android y iPhone.
 
 ## La 2.1.1 y la 2.2
 

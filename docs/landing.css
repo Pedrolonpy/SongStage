@@ -515,3 +515,12 @@ main{overflow-x:clip}
 .ios-get .android-download{text-align:left}
 @media(max-width:800px){.ios-ways{grid-template-columns:1fr}.ios-way{padding-right:0}.ios-way+.ios-way{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
 .ios-get .note{margin-top:18px}
+.langs{margin:26px 0 0}
+.langs h3{font-size:17px;letter-spacing:-.02em;margin:0 0 12px}
+.langs-bar{display:flex;gap:2px;height:10px;border-radius:99px;overflow:hidden}
+.langs-bar i{flex:1 1 0;min-width:3px}
+.langs ul{display:flex;flex-wrap:wrap;gap:8px 20px;margin:14px 0 8px;padding:0;list-style:none;font-size:15px;color:var(--muted)}
+.langs li{display:flex;align-items:center;gap:7px}
+.langs li i{width:10px;height:10px;border-radius:50%}
+.langs strong{color:var(--ink)}
+.langs small{color:var(--muted);font-size:13px}
