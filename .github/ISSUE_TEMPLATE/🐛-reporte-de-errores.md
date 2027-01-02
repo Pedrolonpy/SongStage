@@ -37,7 +37,7 @@ Describe claramente el error encontrado.
 ## 💻 Información del sistema
 
 - Versión de SongStage:
-- Versión de Windows:
+- Dispositivo y sistema (Windows, Android o iOS, con su versión):
 - Arquitectura (64 o 32 bits):
 
 ## 📸 Capturas de pantalla

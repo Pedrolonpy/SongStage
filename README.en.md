@@ -2,7 +2,7 @@
   <a href="README.md">Español</a> · <strong>English</strong>
 </p>
 
-<a href="https://pedrolonpy.github.io/SongStage/en/"><img src="docs/assets/songstage-social-preview-en.png" width="100%" alt="SongStage — Your songs, ready for Sunday. Free for Windows."></a>
+<a href="https://pedrolonpy.github.io/SongStage/en/"><img src="docs/assets/songstage-social-preview-en.png" width="100%" alt="SongStage — Your songs, ready for Sunday. Free for Windows, Android and iPhone."></a>
 
 <p align="center">
   <a href="https://pedrolonpy.github.io/SongStage/en/#rust"><img src="https://img.shields.io/badge/Rust-2.2.0-b94718?logo=rust&amp;logoColor=white" alt="Rust 2.2.0"></a>
@@ -11,32 +11,77 @@
   <a href="https://t.me/+J-uqcsNIZ1UzYTQx"><img src="https://img.shields.io/badge/Telegram-Join_group-1479B8?logo=telegram&amp;logoColor=white" alt="Join the SongStage group on Telegram"></a>
 </p>
 
-**In development · 2.2.0** — We’re migrating SongStage to Rust and preparing an IPA for iPhone. [Platform progress and Windows performance](https://pedrolonpy.github.io/SongStage/en/#rust).
+**SongStage 2.2.0** — The app is now native on Windows, Android and iPhone, with Rust at its core. [What changes from 2.1.1](https://pedrolonpy.github.io/SongStage/en/#rust).
 
 <p align="center">
-  <a href="https://github.com/Pedrolonpy/SongStage/releases/latest"><strong>Download for Windows</strong></a> ·
+  <a href="https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-Setup-2.2.0.exe"><strong>Download for Windows</strong></a> ·
   <a href="https://pedrolonpy.github.io/SongStage/en/#android"><strong>Download for Android</strong></a> ·
+  <a href="#iphone-and-ipad"><strong>Install on iPhone</strong></a> ·
   <a href="https://pedrolonpy.github.io/SongStage/en/">Website</a> ·
   <a href="https://github.com/Pedrolonpy/SongStage/issues">Report an issue</a>
 </p>
 
-**SongStage** is a completely free alternative to OnStage for churches and worship teams. Organize your songs, rehearse in your team's key and plan the order of service in one app for Windows and Android. It works offline without accounts or subscriptions.
+**SongStage** is a completely free alternative to OnStage for churches and worship teams. Organize your songs, rehearse in your team's key and plan the order of service in one app for Windows, Android and iPhone. It works offline without accounts or subscriptions.
 
 ## Getting started
 
 ### Windows
-1. Download the .exe installer from the [latest release](https://github.com/Pedrolonpy/SongStage/releases/latest) for **64-bit Windows 10 or 11**.
-2. Run it under your Windows account. You don't need administrator privileges. The installer can download WebView2 if it's missing.
-3. Open **Canciones → Nueva canción** (Songs → New song) to write your first song or import your library.
+
+1. Download [SongStage-Setup-2.2.0.exe](https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-Setup-2.2.0.exe) for **64-bit Windows 10 or 11**.
+2. Run it under your Windows account. You don't need administrator privileges. If you have 2.1.1, version 2.2 takes its place and offers to bring your songs over; the previous library is not modified.
+3. Open **Songs → New song** to write your first song or import your library.
 
 ### Android
 
-SongStage 2.1.1 is available as an APK for **Android 7.0 or newer**, tested on Android 8.0 with Chrome/WebView 101. Choose the build for your phone:
+For **Android 7.0 or newer**. Installed from outside the Play Store.
 
-- **For most phones (64-bit, arm64):** [download APK](https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-Android-2.1.1-Telefonos-modernos-64bits-arm64.apk). Recommended for most current phones.
-- **For older phones (32-bit, armv7):** [download APK](https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-Android-2.1.1-Telefonos-antiguos-32bits-armv7.apk). Use it on 32-bit models such as the Samsung Galaxy J5 Prime.
+- **Most phones (64-bit, arm64):** [download APK](https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-Rust-Android-2.2.0-Telefonos-modernos-64bits-arm64.apk).
+- **Older phones (32-bit, armv7):** [download APK](https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-Rust-Android-2.2.0-Telefonos-antiguos-32bits-armv7.apk), for example for the Samsung Galaxy J5 Prime.
 
-If you are not sure which one to choose, try **For most phones** first. If Android does not install it, download **For older phones**. Inside the app, updates choose the compatible variant automatically. The APK is installed outside the Play Store.
+If you’re not sure, try the 64-bit build first. If Android does not install it, use the other one.
+
+**If you already have 2.1.1:** version 2.2 installs next to it as a separate app. Export a backup in the previous app, restore it in the new one and check your songs before uninstalling the old one.
+
+### iPhone and iPad
+
+For **iOS 17 or iPadOS 17 or newer**. SongStage is not on the App Store and you **can’t install the IPA just by tapping it**: it has to be signed first. There are two ways.
+
+| | Sideloading with your Apple ID | With a certificate |
+| :--- | :--- | :--- |
+| Cost | Free | Paid (Apple Developer) |
+| How long the signature lasts | 7 days; then you sign again | Up to one year |
+| Limit | 3 apps installed this way | The devices included in the profile |
+
+**Sideloading**
+
+1. Download [SongStage-iOS-2.2.0.ipa](https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-iOS-2.2.0.ipa) on your computer.
+2. Install [Sideloadly](https://sideloadly.io/) or [AltStore](https://altstore.io/) and connect your iPhone.
+3. Choose the IPA and sign it with your Apple ID.
+4. On the iPhone, open **Settings → General → VPN & Device Management** and trust your profile.
+5. If it asks for it, turn on **Settings → Privacy & Security → Developer Mode** and restart.
+
+**Certificate**
+
+Sign the IPA with a developer certificate and a profile that includes your iPhone, install the signed app and trust the profile if asked. The certificate from your own Apple Developer account is the safest. Some services sell them, but we don’t recommend it: Apple can revoke them and the app would stop opening.
+
+To update, sign the new version with the same Apple ID and don’t delete the app. Before reinstalling, make a backup in **Settings → Backups**. SongStage never asks for your Apple ID.
+
+## 2.1.1 and 2.2
+
+| | 2.1.1 | 2.2.0 |
+| :--- | :---: | :---: |
+| Interface | Web page inside a window | Native on each device |
+| Runs on | Windows and Android | Windows, Android, iPhone and iPad |
+| Memory on Windows | 102 MiB | **26 MiB** |
+| Opening on Windows | 2.40 s | **2.14 s** |
+| Memory on Android | 104 MiB | **43 MiB** |
+| Opening on Android | 0.53 s | **0.42 s** |
+| Planning as image, PDF, text and Word | No | **Yes** |
+| YouTube videos | Inside the app | Open in your browser |
+| Windows installer | **13.6 MB** | 52.5 MB |
+| 64-bit APK | **12.3 MB** | 20.8 MB |
+
+Medians of six launches per version on one PC and on an Android 16 emulator. [Method and measurements](https://pedrolonpy.github.io/SongStage/en/#rust).
 
 ## From rehearsal to Sunday
 
@@ -68,18 +113,26 @@ If you are not sure which one to choose, try **For most phones** first. If Andro
 | :---: | :---: |
 | <img src="docs/assets/captura-evento.png" width="460" alt="Events" /> | <img src="docs/assets/captura-estadisticas.png" width="460" alt="Statistics" /> |
 
-| Home | PDF preview |
+| Home | Export to PDF |
 | :---: | :---: |
-| <img src="docs/assets/captura-inicio.png" width="460" alt="Home" /> | <img src="docs/assets/captura-pdf.png" width="460" alt="PDF preview" /> |
+| <img src="docs/assets/captura-inicio.png" width="460" alt="Home" /> | <img src="docs/assets/captura-pdf.png" width="460" alt="Export to PDF" /> |
 
-| SongStage for Android | Service Guide filters |
+| Planilla Express | Sync |
 | :---: | :---: |
-| <img src="docs/assets/android-inicio.png" width="230" alt="SongStage Home on Android with the First steps button" /> | <img src="docs/assets/android-guia.png" width="230" alt="Service Guide filters and date on Android" /> |
+| <img src="docs/assets/captura-planilla.png" width="460" alt="Planilla Express" /> | <img src="docs/assets/captura-sync.png" width="460" alt="Sync" /> |
+
+| Songs on Android | Reader on Android | Planning on Android |
+| :---: | :---: | :---: |
+| <img src="docs/assets/android-canciones.png" width="230" alt="Songs on Android" /> | <img src="docs/assets/android-lector.png" width="230" alt="Reader on Android" /> | <img src="docs/assets/android-plan.png" width="230" alt="Planning on Android" /> |
+
+| Tablet |
+| :---: |
+| <img src="docs/assets/android-tableta.png" width="700" alt="SongStage on an Android tablet" /> |
 
 </details>
 
 ## Your data and backups
 
-SongStage stores your library, profile, guides and events locally in SQLite on your device. To move them to another PC, open **Ajustes → Copias de seguridad** (Settings → Backups), export a .songstage backup and restore it on the other computer. Transfer linked external files separately. YouTube previews and updates require internet access.
+SongStage stores your library, profile, guides and events locally in SQLite on your device. To move them to another PC, open **Settings → Backups**, export a .songstage backup and restore it on the other computer. Transfer linked external files separately. YouTube links and updates need an internet connection.
 
-This repository hosts the official website and published installers and APKs. The desktop application's source code is maintained separately. SongStage is independent of OnStage and is not sponsored by it. [MIT license](LICENSE).
+This repository hosts the official website and published installers. The application's source code is maintained separately. SongStage is independent of OnStage and is not sponsored by it. [MIT license](LICENSE).

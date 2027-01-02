@@ -14,11 +14,11 @@ Describe el problema al instalar o ejecutar SongStage.
 
 ## 💻 Información del equipo
 
-- Versión de Windows:
+- Dispositivo y sistema (Windows, Android o iOS, con su versión):
 - Versión de SongStage:
 - Procesador:
 - Memoria RAM:
-- Arquitectura (32 o 64 bits):
+- Arquitectura (32 o 64 bits), si la conoces:
 
 ## 📦 Instalador utilizado
 

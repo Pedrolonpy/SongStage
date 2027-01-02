@@ -490,3 +490,28 @@ main{overflow-x:clip}
 .bench-link:hover{color:var(--ink)}
 .bars>div b{white-space:nowrap}
 #android-bench{margin-top:20px}
+
+/* Comparación 2.1.1 y 2.2, e instalación en iPhone */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.compare table{margin-top:0;font-size:15px}
+.compare thead th{font-size:14px;color:var(--muted);padding-bottom:10px}
+.compare thead th:last-child{color:var(--blue)}
+.compare td,.compare th{width:33%;padding:11px 8px;line-height:1.35}
+.compare td:last-child{font-weight:700}
+.compare th:first-child{padding-left:0}
+.compare-note{margin:14px 0 0;font-size:14px;color:var(--muted)}
+.coverage{margin-top:20px}
+.android-shot.tablet{grid-column:1/-1}
+.ios-ways{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid var(--line)}
+.ios-way{padding:30px 5% 30px 0}
+.ios-way+.ios-way{padding:30px 0 30px 5%;border-left:1px solid var(--line)}
+.ios-way h3{margin:0;font-size:clamp(21px,2vw,27px);letter-spacing:-.035em}
+.ios-cost{margin:6px 0 0;color:var(--blue);font-size:15px;font-weight:700}
+.ios-way ol{display:grid;gap:10px;margin:18px 0;padding-left:22px;line-height:1.5}
+.ios-way li::marker{color:var(--blue);font-weight:750}
+.ios-way a{color:var(--blue);font-weight:650}
+.ios-way p:last-child{margin:0;color:var(--muted);font-size:15px;line-height:1.55}
+.ios-get{max-width:620px;margin:28px auto 0;text-align:center}
+.ios-get .android-download{text-align:left}
+@media(max-width:800px){.ios-ways{grid-template-columns:1fr}.ios-way{padding-right:0}.ios-way+.ios-way{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+.ios-get .note{margin-top:18px}

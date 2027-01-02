@@ -29,11 +29,12 @@ const root = document.documentElement
 let manualTheme = false
 try { manualTheme = ['dark','light'].includes(localStorage.getItem('songstage.theme')) } catch {}
 
-// Only use genuine paired captures. ProStage has a fixed dark background.
+// Only use genuine paired captures.
 const previews = [
   ['.hero-shot a', 'avance-inicio', 'avance-inicio-claro'],
-  ['#shot-biblioteca', 'avance-biblioteca-oscuro', 'avance-biblioteca'],
-  ['#shot-afinador', 'avance-afinador', 'avance-afinador-claro']
+  ['#shot-plan', 'avance-guia', 'avance-guia-claro'],
+  ['#shot-planilla', 'avance-planilla', 'avance-planilla-claro'],
+  ['#shot-sync', 'avance-sync', 'avance-sync-claro']
 ]
 function updatePreview(dark) {
   for (const [selector, darkFile, lightFile] of previews) {

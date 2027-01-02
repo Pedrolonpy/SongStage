@@ -2,7 +2,7 @@
   <strong>Español</strong> · <a href="README.en.md">English</a>
 </p>
 
-<a href="https://pedrolonpy.github.io/SongStage/"><img src=".github/songstage-banner.png" width="100%" alt="SongStage — Tu repertorio listo para el domingo. Totalmente gratis para Windows."></a>
+<a href="https://pedrolonpy.github.io/SongStage/"><img src=".github/songstage-banner.png" width="100%" alt="SongStage — Tu repertorio listo para el domingo. Gratis para Windows, Android y iPhone."></a>
 
 <p align="center">
   <a href="https://pedrolonpy.github.io/SongStage/#rust"><img src="https://img.shields.io/badge/Rust-2.2.0-b94718?logo=rust&amp;logoColor=white" alt="Rust 2.2.0"></a>
@@ -11,32 +11,77 @@
   <a href="https://t.me/+J-uqcsNIZ1UzYTQx"><img src="https://img.shields.io/badge/Telegram-Unirme_al_grupo-1479B8?logo=telegram&amp;logoColor=white" alt="Únete al grupo de SongStage en Telegram"></a>
 </p>
 
-**En desarrollo · 2.2.0** — Estamos migrando SongStage a Rust y preparando una IPA para iPhone. [Avance por plataforma y rendimiento en Windows](https://pedrolonpy.github.io/SongStage/#rust).
+**SongStage 2.2.0** — La app es nativa en Windows, Android y iPhone, con Rust en el centro. [Qué cambia frente a la 2.1.1](https://pedrolonpy.github.io/SongStage/#rust).
 
 <p align="center">
-  <a href="https://github.com/Pedrolonpy/SongStage/releases/latest"><strong>Descargar para Windows</strong></a> ·
+  <a href="https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-Setup-2.2.0.exe"><strong>Descargar para Windows</strong></a> ·
   <a href="https://pedrolonpy.github.io/SongStage/#android"><strong>Descargar para Android</strong></a> ·
+  <a href="#iphone-y-ipad"><strong>Instalar en iPhone</strong></a> ·
   <a href="https://pedrolonpy.github.io/SongStage/">Sitio oficial</a> ·
   <a href="https://github.com/Pedrolonpy/SongStage/issues">Reportar un problema</a>
 </p>
 
-**SongStage** es una alternativa totalmente gratuita a OnStage para iglesias y equipos de alabanza. Organiza tu repertorio, ensaya en la tonalidad de tu equipo y prepara el orden del culto desde una sola aplicación para Windows y Android. Funciona sin conexión, sin cuentas y sin suscripciones.
+**SongStage** es una alternativa totalmente gratuita a OnStage para iglesias y equipos de alabanza. Organiza tu repertorio, ensaya en la tonalidad de tu equipo y prepara el orden del culto desde una sola aplicación para Windows, Android y iPhone. Funciona sin conexión, sin cuentas y sin suscripciones.
 
 ## Primeros pasos
 
 ### Windows
-1. Descarga el instalador .exe de la [última versión](https://github.com/Pedrolonpy/SongStage/releases/latest) para **Windows 10 u 11 de 64 bits**.
-2. Ejecútalo con tu cuenta de Windows. No necesitas permisos de administrador. Si falta WebView2, el instalador puede descargarlo.
+
+1. Descarga [SongStage-Setup-2.2.0.exe](https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-Setup-2.2.0.exe) para **Windows 10 u 11 de 64 bits**.
+2. Ejecútalo con tu cuenta de Windows. No necesitas permisos de administrador. Si tienes la 2.1.1, la 2.2 ocupa su lugar y te ofrece traer tus canciones; la biblioteca anterior no se modifica.
 3. Abre **Canciones → Nueva canción** para escribir tu primera canción o importar tu repertorio.
 
 ### Android
 
-SongStage 2.1.1 está disponible como APK para **Android 7.0 o superior**, probada en Android 8.0 y Chrome/WebView 101. Elige la variante según tu teléfono:
+Para **Android 7.0 o superior**. Se instala fuera de Play Store.
 
-- **Para la mayoría de teléfonos (64 bits, arm64):** [descargar APK](https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-Android-2.1.1-Telefonos-modernos-64bits-arm64.apk). Es la recomendada para la mayoría de teléfonos actuales.
-- **Para teléfonos antiguos (32 bits, armv7):** [descargar APK](https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-Android-2.1.1-Telefonos-antiguos-32bits-armv7.apk). Úsala en modelos de 32 bits, como el Samsung Galaxy J5 Prime.
+- **La mayoría de teléfonos (64 bits, arm64):** [descargar APK](https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-Rust-Android-2.2.0-Telefonos-modernos-64bits-arm64.apk).
+- **Teléfonos antiguos (32 bits, armv7):** [descargar APK](https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-Rust-Android-2.2.0-Telefonos-antiguos-32bits-armv7.apk), por ejemplo para el Samsung Galaxy J5 Prime.
 
-Si no sabes cuál elegir, intenta primero la de **la mayoría de teléfonos**. Si Android no la instala, descarga la de **teléfonos antiguos**. Dentro de la app, las actualizaciones eligen solas la variante compatible. La APK se instala fuera de Play Store.
+Si no sabes cuál elegir, prueba primero la de 64 bits. Si Android no la instala, usa la otra.
+
+**Si ya tienes la 2.1.1:** la 2.2 se instala al lado, como una app aparte. Exporta una copia en la app anterior, restáurala en la nueva y comprueba tus canciones antes de desinstalar la anterior.
+
+### iPhone y iPad
+
+Para **iOS 17 o iPadOS 17 o superior**. SongStage no está en la App Store y el archivo IPA **no se instala con solo tocarlo**: primero hay que firmarlo. Hay dos formas.
+
+| | Sideloading con tu Apple ID | Con un certificado |
+| :--- | :--- | :--- |
+| Costo | Gratis | De pago (Apple Developer) |
+| Cuánto dura la firma | 7 días; después se vuelve a firmar | Hasta un año |
+| Límite | 3 apps instaladas así | Los dispositivos incluidos en el perfil |
+
+**Sideloading**
+
+1. Descarga [SongStage-iOS-2.2.0.ipa](https://github.com/Pedrolonpy/SongStage/releases/latest/download/SongStage-iOS-2.2.0.ipa) en tu computadora.
+2. Instala [Sideloadly](https://sideloadly.io/) o [AltStore](https://altstore.io/) y conecta el iPhone.
+3. Elige el IPA y firma con tu Apple ID.
+4. En el iPhone, abre **Ajustes → General → VPN y gestión de dispositivos** y confía en tu perfil.
+5. Si te lo pide, activa **Ajustes → Privacidad y seguridad → Modo de desarrollador** y reinicia.
+
+**Certificado**
+
+Firma el IPA con un certificado de desarrollador y un perfil que incluya tu iPhone, instala la app firmada y confía en el perfil si te lo pide. El certificado de tu propia cuenta de Apple Developer es el más seguro. También hay servicios que los venden, pero no los recomendamos: Apple puede anularlos y la app dejaría de abrir.
+
+Para actualizar, firma la versión nueva con el mismo Apple ID y no borres la app. Antes de reinstalar, haz una copia en **Ajustes → Copias de seguridad**. SongStage nunca te pide tu Apple ID.
+
+## La 2.1.1 y la 2.2
+
+| | 2.1.1 | 2.2.0 |
+| :--- | :---: | :---: |
+| Interfaz | Página web dentro de una ventana | Nativa en cada equipo |
+| Dónde funciona | Windows y Android | Windows, Android, iPhone y iPad |
+| Memoria en Windows | 102 MiB | **26 MiB** |
+| Abrir en Windows | 2,40 s | **2,14 s** |
+| Memoria en Android | 104 MiB | **43 MiB** |
+| Abrir en Android | 0,53 s | **0,42 s** |
+| Planificación en imagen, PDF, texto y Word | No | **Sí** |
+| Videos de YouTube | Dentro de la app | Se abren en tu navegador |
+| Instalador de Windows | **13,6 MB** | 52,5 MB |
+| APK de 64 bits | **12,3 MB** | 20,8 MB |
+
+Medianas de seis aperturas por versión en un PC y en un emulador de Android 16. [Método y mediciones](https://pedrolonpy.github.io/SongStage/#rust).
 
 ## Del ensayo al domingo
 
@@ -68,18 +113,26 @@ Si no sabes cuál elegir, intenta primero la de **la mayoría de teléfonos**. S
 | :---: | :---: |
 | <img src="docs/assets/captura-evento.png" width="460" alt="Eventos" /> | <img src="docs/assets/captura-estadisticas.png" width="460" alt="Estadísticas" /> |
 
-| Inicio | Vista previa de PDF |
+| Inicio | Exportar a PDF |
 | :---: | :---: |
-| <img src="docs/assets/captura-inicio.png" width="460" alt="Inicio" /> | <img src="docs/assets/captura-pdf.png" width="460" alt="Vista previa de PDF" /> |
+| <img src="docs/assets/captura-inicio.png" width="460" alt="Inicio" /> | <img src="docs/assets/captura-pdf.png" width="460" alt="Exportar a PDF" /> |
 
-| SongStage para Android | Filtros de Guías de Culto |
+| Planilla Express | Sincronizar |
 | :---: | :---: |
-| <img src="docs/assets/android-inicio.png" width="230" alt="Inicio de SongStage en Android con el botón de Primeros pasos" /> | <img src="docs/assets/android-guia.png" width="230" alt="Filtros y fecha de Guías de Culto en Android" /> |
+| <img src="docs/assets/captura-planilla.png" width="460" alt="Planilla Express" /> | <img src="docs/assets/captura-sync.png" width="460" alt="Sincronizar" /> |
+
+| Canciones en Android | Lector en Android | Planificación en Android |
+| :---: | :---: | :---: |
+| <img src="docs/assets/android-canciones.png" width="230" alt="Canciones en Android" /> | <img src="docs/assets/android-lector.png" width="230" alt="Lector en Android" /> | <img src="docs/assets/android-plan.png" width="230" alt="Planificación en Android" /> |
+
+| Tableta |
+| :---: |
+| <img src="docs/assets/android-tableta.png" width="700" alt="SongStage en una tableta Android" /> |
 
 </details>
 
 ## Tus datos y copias de seguridad
 
-SongStage guarda la biblioteca, el perfil, las guías y los eventos en SQLite en tu equipo o teléfono. Para trasladarlos a otra PC, abre **Ajustes → Copias de seguridad**, exporta una copia .songstage y restáurala en el otro equipo. Los archivos externos vinculados se trasladan por separado. Las vistas previas de YouTube y las actualizaciones requieren Internet.
+SongStage guarda la biblioteca, el perfil, las guías y los eventos en SQLite en tu equipo o teléfono. Para trasladarlos a otra PC, abre **Ajustes → Copias de seguridad**, exporta una copia .songstage y restáurala en el otro equipo. Los archivos externos vinculados se trasladan por separado. Los enlaces de YouTube y las actualizaciones necesitan Internet.
 
-Este repositorio contiene el sitio oficial y los instaladores y APK publicados. El código fuente de la aplicación se mantiene por separado. SongStage es independiente de OnStage y no cuenta con su patrocinio. [Licencia MIT](LICENSE).
+Este repositorio contiene el sitio oficial y los instaladores publicados. El código fuente de la aplicación se mantiene por separado. SongStage es independiente de OnStage y no cuenta con su patrocinio. [Licencia MIT](LICENSE).
