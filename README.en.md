@@ -68,9 +68,9 @@ To update, sign the new version with the same Apple ID and don’t delete the ap
 
 ## Made in Rust
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/lenguajes-en-dark.svg"><img src="docs/assets/lenguajes-en.svg" width="100%" alt="Languages: Rust 70.3%, Kotlin 14.4%, Swift 14.4%, other 0.9%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/lenguajes-en-dark.svg"><img src="docs/assets/lenguajes-en.svg" width="100%" alt="Languages: Rust 99.2%, JavaScript 0.7%, PowerShell 0.1%"></picture>
 
-All three apps share one Rust core: the library, the music engine and the PDFs. Kotlin and Swift draw the interface on Android and iPhone.
+Percentages for the Windows app, whose interface is also Rust. Android and iPhone share its core: the library, the music engine and the PDFs.
 
 ## 2.1.1 and 2.2
 

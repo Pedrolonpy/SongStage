@@ -68,9 +68,9 @@ Para actualizar, firma la versión nueva con el mismo Apple ID y no borres la ap
 
 ## Hecho en Rust
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/lenguajes-dark.svg"><img src="docs/assets/lenguajes.svg" width="100%" alt="Lenguajes: Rust 70,3%, Kotlin 14,4%, Swift 14,4%, otros 0,9%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/lenguajes-dark.svg"><img src="docs/assets/lenguajes.svg" width="100%" alt="Lenguajes: Rust 99,2%, JavaScript 0,7%, PowerShell 0,1%"></picture>
 
-Las tres apps comparten un mismo núcleo en Rust: la biblioteca, la música y los PDF. Kotlin y Swift dibujan la interfaz en Android y iPhone.
+Porcentajes de la app de Windows, que también tiene la interfaz en Rust. Android y iPhone comparten su núcleo: la biblioteca, la música y los PDF.
 
 ## La 2.1.1 y la 2.2
 
