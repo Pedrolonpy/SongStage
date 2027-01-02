@@ -21,7 +21,7 @@
   <a href="https://github.com/Pedrolonpy/SongStage/issues">Report an issue</a>
 </p>
 
-**SongStage** is a completely free alternative to OnStage for churches and worship teams. Organize your songs, rehearse in your team's key and plan the order of service in one app for Windows, Android and iPhone. It works offline without accounts or subscriptions.
+**SongStage** is a completely free alternative to OnStage for churches and worship teams. Organize your songs, rehearse in your team's key and plan the order of service in one app for Windows, Android, iPhone and iPad. It works offline without accounts or subscriptions.
 
 ## Getting started
 

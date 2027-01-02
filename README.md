@@ -21,7 +21,7 @@
   <a href="https://github.com/Pedrolonpy/SongStage/issues">Reportar un problema</a>
 </p>
 
-**SongStage** es una alternativa totalmente gratuita a OnStage para iglesias y equipos de alabanza. Organiza tu repertorio, ensaya en la tonalidad de tu equipo y prepara el orden del culto desde una sola aplicación para Windows, Android y iPhone. Funciona sin conexión, sin cuentas y sin suscripciones.
+**SongStage** es una alternativa totalmente gratuita a OnStage para iglesias y equipos de alabanza. Organiza tu repertorio, ensaya en la tonalidad de tu equipo y prepara el orden del culto desde una sola aplicación para Windows, Android, iPhone y iPad. Funciona sin conexión, sin cuentas y sin suscripciones.
 
 ## Primeros pasos
 
